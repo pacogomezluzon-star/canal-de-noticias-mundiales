@@ -681,3 +681,4 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   de Dios, CC BY 2.0), Old Sana'a skyline + Bab al-Yemen (Jialiang Gao), Knoxville ×2, Ayuntamiento y Santa María la Real de Aranda, Starship ×2.
   Descartadas por personas sin identificar en primer plano: 1222_b2 (calle de Saná) y 1222_d1 (Wikiencuentro, grupo). Openverse 429 todo el rato.
   IG contenedor 18151525297590444 creado a las 18:57Z; send_later 21:45 (trig_01Bt821JyrTMQpFXhgdGfVbH). YouTube sigue suspendido.
+  22/12 publicado: Instagram https://www.instagram.com/reel/DhQwAXzvv36/ (20:53:26Z; el worker se reinició y se publicó 8 min tarde). YouTube no (suspendido). Trozos de Drive en la papelera.
