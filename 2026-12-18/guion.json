@@ -1,0 +1,170 @@
+{
+ "fecha": "Viernes 18 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Viernes",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Perú · Alud",
+   "titular": "Ya son 19 los muertos por el alud de Huancavelica",
+   "dato": "19",
+   "dato_txt": "muertos y más de una docena de desaparecidos",
+   "fuente": "RPP · Noticias SIN",
+   "mapa": {
+    "centro": [
+     -74.98,
+     -12.78
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Peru"
+    ],
+    "pins": [
+     [
+      -74.98,
+      -12.78,
+      "HUANCAVELICA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1217_a2",
+    "1217_a3"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Italia · Naufragio",
+   "titular": "Naufragio en Lampedusa: mueren 6 niños",
+   "dato": "14",
+   "dato_txt": "muertos, 6 de ellos niños; 32 rescatados",
+   "fuente": "ANSA · Vatican News",
+   "mapa": {
+    "centro": [
+     12.6,
+     35.5
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Italy"
+    ],
+    "pins": [
+     [
+      12.6,
+      35.5,
+      "LAMPEDUSA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1218_b2",
+    "1218_b1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Japón · Terremoto",
+   "titular": "Terremoto de magnitud 7,2 frente a Hokkaido",
+   "dato": "7,2",
+   "dato_txt": "de magnitud; sin alerta de tsunami",
+   "fuente": "AFP · ABC News",
+   "mapa": {
+    "centro": [
+     145.6,
+     43.3
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Japan"
+    ],
+    "pins": [
+     [
+      145.6,
+      43.3,
+      "NEMURO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1218_c1",
+    "1218_c3"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "EE. UU. · Delphi",
+   "titular": "Anulan la condena por el doble crimen de Delphi",
+   "dato": "130",
+   "dato_txt": "años de condena anulados; habrá nuevo juicio",
+   "fuente": "AP · NBC News",
+   "mapa": {
+    "centro": [
+     -86.68,
+     40.59
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -86.68,
+      40.59,
+      "DELPHI"
+     ]
+    ]
+   },
+   "fotos": [
+    "1218_d1",
+    "1218_d2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Investidura",
+   "titular": "La investidura de Feijóo, entre el 15 y el 20 de enero",
+   "dato": "23/12",
+   "dato_txt": "se constituyen las nuevas Cortes",
+   "fuente": "elDiario.es · Público",
+   "mapa": {
+    "centro": [
+     -3.71,
+     40.42
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.71,
+      40.42,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "1218_f1",
+    "1213_h1"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

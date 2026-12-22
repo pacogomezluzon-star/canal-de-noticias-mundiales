@@ -1,0 +1,170 @@
+{
+ "fecha": "Sábado 14 nov 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Sábado",
+   "sub": "Mundo · España · en un minuto",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "EE. UU. · Transporte",
+   "titular": "Caos aéreo: Estados Unidos paraliza todos sus vuelos",
+   "dato": "+4 horas",
+   "dato_txt": "sin despegues en todo el país y miles de cancelaciones. La Casa Blanca pide 30.000 M$",
+   "fuente": "CNN · NBC News · CBC",
+   "mapa": {
+    "centro": [
+     -98,
+     39
+    ],
+    "zoom": 1500,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -77.04,
+      38.9,
+      "WASHINGTON"
+     ]
+    ]
+   },
+   "fotos": [
+    "a1a",
+    "a1b"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "España · Elecciones 29-N",
+   "titular": "Feijóo eliminaría los ministerios de Vivienda e Igualdad",
+   "dato": "Vivienda",
+   "dato_txt": "dependería de una vicepresidencia, matiza después el candidato del PP",
+   "fuente": "Infobae · El Economista · Noticias de Navarra",
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -8.54,
+      42.88,
+      "SANTIAGO"
+     ]
+    ]
+   },
+   "fotos": [
+    "n4c",
+    "n3b",
+    "n3a"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "España · Campaña",
+   "titular": "Lanzan huevos y petardos en un acto del PP en Hernani",
+   "dato": "0 heridos",
+   "dato_txt": "y ningún detenido por ahora. La Ertzaintza investiga",
+   "fuente": "Europa Press · Infobae · Última Hora",
+   "fotos": [
+    "h3a"
+   ],
+   "mapa_historia": {
+    "centro": [
+     -3.0,
+     41.5
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -1.976,
+      43.265,
+      "HERNANI"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "EE. UU. · Espacio",
+   "titular": "El propulsor de Starship cancela su captura y cae al mar",
+   "dato": "Hoy",
+   "dato_txt": "SpaceX intentará atrapar la nave, que sigue en órbita. Nunca se ha hecho",
+   "fuente": "Benzinga · The Next Web · Hardware Busters",
+   "mapa": {
+    "centro": [
+     -97.16,
+     25.99
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -97.16,
+      25.99,
+      "STARBASE"
+     ]
+    ]
+   },
+   "fotos": [
+    "s5b",
+    "s5a",
+    "s5c"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "Asia · Política",
+   "titular": "Trump viaja a Manila y después a China para ver a Xi",
+   "dato": "16-18 nov",
+   "dato_txt": "cumbre de la ASEAN en Manila; después, cumbre APEC en Shenzhen (China)",
+   "fuente": "The Star · Khaleej Times · Tribune (Filipinas)",
+   "mapa": {
+    "centro": [
+     121,
+     14.6
+    ],
+    "zoom": 3000,
+    "paises": [
+     "Philippines"
+    ],
+    "pins": [
+     [
+      120.98,
+      14.6,
+      "MANILA"
+     ]
+    ]
+   },
+   "fotos": [
+    "m5a"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

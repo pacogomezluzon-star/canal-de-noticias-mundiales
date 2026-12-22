@@ -1,0 +1,170 @@
+{
+ "fecha": "Jueves 17 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Jueves",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Perú · Alud",
+   "titular": "Un alud de lodo sepulta casas en Huancavelica",
+   "dato": "13",
+   "dato_txt": "muertos, 10 heridos y 4 desaparecidos",
+   "fuente": "La República · El Mercurio",
+   "mapa": {
+    "centro": [
+     -74.98,
+     -12.78
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Peru"
+    ],
+    "pins": [
+     [
+      -74.98,
+      -12.78,
+      "HUANCAVELICA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1217_a2",
+    "1217_a3"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "India · Mina",
+   "titular": "Ya son 33 los muertos en la mina de Chinakuri",
+   "dato": "33",
+   "dato_txt": "muertos; unos 25 mineros desaparecidos",
+   "fuente": "AFP · Euronews",
+   "mapa": {
+    "centro": [
+     86.98,
+     23.68
+    ],
+    "zoom": 5200,
+    "paises": [
+     "India"
+    ],
+    "pins": [
+     [
+      86.98,
+      23.68,
+      "CHINAKURI"
+     ]
+    ]
+   },
+   "fotos": [
+    "1217_b1",
+    "1217_b2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "EE. UU. · Epstein",
+   "titular": "La Cámara tumba el veto de Trump sobre los archivos de Epstein",
+   "dato": "415-5",
+   "dato_txt": "votos para anular el veto; ahora decide el Senado",
+   "fuente": "NBC · Forbes",
+   "mapa": {
+    "centro": [
+     -77.01,
+     38.89
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -77.01,
+      38.89,
+      "WASHINGTON"
+     ]
+    ]
+   },
+   "fotos": [
+    "1217_e1",
+    "1217_e2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "EE. UU. · Hallazgo",
+   "titular": "Buscaban un avión y hallaron una goleta de 1880",
+   "dato": "1880",
+   "dato_txt": "año en que se hundió el Tom Boy, hoy intacto",
+   "fuente": "ABC News · WILX",
+   "mapa": {
+    "centro": [
+     -87.4,
+     46.6
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -87.4,
+      46.6,
+      "LAGO SUPERIOR"
+     ]
+    ]
+   },
+   "fotos": [
+    "1217_d2",
+    "1217_d1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Trenes",
+   "titular": "Vuelve el AVE Madrid-Andalucía tras el choque de Urda",
+   "dato": "60 %",
+   "dato_txt": "de los trenes, 50 días después del accidente",
+   "fuente": "EFE · Hosteltur",
+   "mapa": {
+    "centro": [
+     -3.84,
+     39.41
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.84,
+      39.41,
+      "URDA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1217_f2",
+    "1217_f1"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

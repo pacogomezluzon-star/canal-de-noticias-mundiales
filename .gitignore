@@ -1,0 +1,23 @@
+# Salidas generadas (se rehacen con los scripts)
+*.mp4
+*.mp3
+yt.mp4
+trozos/
+partes/
+render.log
+brian.log
+entrega/
+# Paquetes instalados y copias de seguridad
+mapa/
+__pycache__/
+*.pyc
+*.tgz
+# Fotos descargadas de Wikimedia Commons (se vuelven a bajar con directo.py; créditos en fotos/creditos.json)
+fotos/*.jpg
+fotos/*.png
+fotos/cand/
+# Secretos
+.env
+.env.*
+# Registros de ffmpeg a 2 pasadas
+ffmpeg2pass*

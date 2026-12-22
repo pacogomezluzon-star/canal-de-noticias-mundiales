@@ -1,0 +1,169 @@
+{
+ "fecha": "Domingo 15 nov 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Domingo",
+   "sub": "Mundo · España · en un minuto",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "China · EE. UU. · Rusia",
+   "titular": "Trump, Xi y Putin se reunirán los tres juntos en China",
+   "dato": "19 nov",
+   "dato_txt": "en Shenzhen, según el Kremlin. Pekín aún no lo ha confirmado",
+   "fuente": "CNN · TASS · Anadolu",
+   "mapa": {
+    "centro": [
+     114.06,
+     22.54
+    ],
+    "zoom": 2600,
+    "paises": [
+     "China"
+    ],
+    "pins": [
+     [
+      114.06,
+      22.54,
+      "SHENZHEN"
+     ]
+    ]
+   },
+   "fotos": [
+    "1115_a",
+    "1115_b"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Irán · Golfo Pérsico",
+   "titular": "Irán lanza drones contra una base de EE. UU. en Baréin",
+   "dato": "6 drones",
+   "dato_txt": "derribados antes de llegar. Arabia Saudí, Catar, Jordania y Egipto condenan el ataque",
+   "fuente": "The Hill · Anadolu · Finwire",
+   "mapa": {
+    "centro": [
+     50.55,
+     26.1
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Bahrain",
+     "Iran"
+    ],
+    "pins": [
+     [
+      50.55,
+      26.1,
+      "BARÉIN"
+     ]
+    ]
+   },
+   "fotos": [
+    "1115_c",
+    "1115_d"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Gaza · Oriente Próximo",
+   "titular": "18 países condenan el ataque israelí al hospital Nasser",
+   "dato": "18",
+   "dato_txt": "países, entre ellos Arabia Saudí, Egipto y Turquía, piden que se respete el alto el fuego",
+   "fuente": "Gulf News · Middle East Monitor · Daily News Egypt",
+   "mapa": {
+    "centro": [
+     34.3,
+     31.35
+    ],
+    "zoom": 9000,
+    "paises": [
+     "Palestine"
+    ],
+    "pins": [
+     [
+      34.3,
+      31.35,
+      "JAN YUNIS"
+     ]
+    ]
+   },
+   "fotos": [
+    "1115_i"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "España · Elecciones 29-N",
+   "titular": "A dos semanas del 29-N, el PP sigue por delante",
+   "dato": "31,4 %",
+   "dato_txt": "PP frente al 26,9 % del PSOE en la media de encuestas. PP y Vox sumarían mayoría",
+   "fuente": "elDiario.es · MDZ · Ex-Ante",
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.7,
+      40.42,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "1115_h"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "Música",
+   "titular": "Mañana, nominados a los Grammy: Rosalía entre las favoritas",
+   "dato": "16 nov",
+   "dato_txt": "se anuncian los nominados. «LUX» aspira a álbum del año",
+   "fuente": "Popticular · Forbes",
+   "mapa": {
+    "centro": [
+     -118.24,
+     34.05
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -118.24,
+      34.05,
+      "LOS ÁNGELES"
+     ]
+    ]
+   },
+   "fotos": [
+    "1115_g",
+    "1115_f"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

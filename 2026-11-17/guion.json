@@ -1,0 +1,165 @@
+{
+ "fecha": "Martes 17 nov 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Martes",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Bulo viral",
+   "titular": "No, hoy no hay ningún «apagón mundial»",
+   "dato": "FALSO",
+   "dato_txt": "solo había una prueba de alertas de emergencia en EE. UU. por radio y TV",
+   "fuente": "El Comercio · N+ · KTTC",
+   "mapa": {
+    "centro": [
+     -77.0,
+     38.9
+    ],
+    "zoom": 2600,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -77.04,
+      38.9,
+      "EE. UU."
+     ]
+    ]
+   },
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Ucrania · Rusia",
+   "titular": "Ucrania golpea el puente de Crimea",
+   "dato": "Cortado",
+   "dato_txt": "el tráfico por carretera. Kiev dice que se hundió un tramo; Moscú, daños menores",
+   "fuente": "ABC News · CNBC · Kyiv Independent",
+   "mapa": {
+    "centro": [
+     36.5,
+     45.3
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Ukraine",
+     "Russia"
+    ],
+    "pins": [
+     [
+      36.51,
+      45.31,
+      "PUENTE DE CRIMEA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1117_c",
+    "1117_d"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "EE. UU. · Irán",
+   "titular": "Trump amenaza a Irán: «un precio como nunca antes»",
+   "dato": "Washington",
+   "dato_txt": "teme un ataque químico contra altos cargos. Irán lo niega",
+   "fuente": "Euronews · Perfil · Ámbito",
+   "mapa": {
+    "centro": [
+     51.39,
+     35.69
+    ],
+    "zoom": 2600,
+    "paises": [
+     "Iran"
+    ],
+    "pins": [
+     [
+      51.39,
+      35.69,
+      "TEHERÁN"
+     ]
+    ]
+   },
+   "fotos": [
+    "1117_e"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "México · Economía",
+   "titular": "México ofrece su tren interoceánico como alternativa al Canal de Panamá",
+   "dato": "2 océanos",
+   "dato_txt": "unidos por tren entre Salina Cruz y Coatzacoalcos",
+   "fuente": "Infobae · Forbes México · Panamá América",
+   "mapa": {
+    "centro": [
+     -94.8,
+     17.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Mexico"
+    ],
+    "pins": [
+     [
+      -94.9,
+      17.0,
+      "ISTMO DE TEHUANTEPEC"
+     ]
+    ]
+   },
+   "fotos": [
+    "n5b"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Transporte",
+   "titular": "Huelga de trenes en España: 682 afectados",
+   "dato": "444",
+   "dato_txt": "trenes circulan por los servicios mínimos (65 %)",
+   "fuente": "El Español · Qué! · Ministerio de Transportes",
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.69,
+      40.41,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "1117_k"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

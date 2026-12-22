@@ -1,0 +1,170 @@
+{
+ "fecha": "Lunes 16 nov 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Lunes",
+   "sub": "Mundo · España · en un minuto",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Ucrania · Rusia",
+   "titular": "Ucrania lanza el mayor ataque con drones de la guerra",
+   "dato": "1.336",
+   "dato_txt": "drones derribados en 16 regiones, según Moscú",
+   "fuente": "Reuters · NBC News · Washington Times",
+   "mapa": {
+    "centro": [
+     39.0,
+     50.5
+    ],
+    "zoom": 2600,
+    "paises": [
+     "Russia",
+     "Ukraine"
+    ],
+    "pins": [
+     [
+      39.7,
+      47.1,
+      "SUR DE RUSIA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1116_a",
+    "1116_b"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Música · España",
+   "titular": "Rosalía logra 9 nominaciones a los Grammy",
+   "dato": "9",
+   "dato_txt": "nominaciones, entre ellas álbum del año por «LUX». Solo RAYE tiene más (11)",
+   "fuente": "Billboard · Telemundo · Consequence",
+   "mapa": {
+    "centro": [
+     -118.24,
+     34.05
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -118.24,
+      34.05,
+      "LOS ÁNGELES"
+     ]
+    ]
+   },
+   "fotos": [
+    "1116_c",
+    "1116_d"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "México · Narcotráfico",
+   "titular": "Muere Félix Gallardo, el «jefe de jefes» del narco",
+   "dato": "80 años",
+   "dato_txt": "fundador del Cártel de Guadalajara. Murió en un hospital de esa ciudad",
+   "fuente": "Proceso · Milenio · El Español",
+   "mapa": {
+    "centro": [
+     -103.35,
+     20.67
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Mexico"
+    ],
+    "pins": [
+     [
+      -103.35,
+      20.67,
+      "GUADALAJARA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1116_e"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "China · EE. UU. · Rusia",
+   "titular": "China confirma la cumbre de Xi, Trump y Putin",
+   "dato": "Jueves",
+   "dato_txt": "en Shenzhen. Hablarán de reducir las armas nucleares",
+   "fuente": "Korea Times · Yahoo News · Manila Times",
+   "mapa": {
+    "centro": [
+     114.06,
+     22.54
+    ],
+    "zoom": 2600,
+    "paises": [
+     "China"
+    ],
+    "pins": [
+     [
+      114.06,
+      22.54,
+      "SHENZHEN"
+     ]
+    ]
+   },
+   "fotos": [
+    "1116_f",
+    "1116_g"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "Tailandia · Suceso",
+   "titular": "Un incendio en Phuket deja 11 muertos",
+   "dato": "11",
+   "dato_txt": "muertos y al menos 16 heridos en un edificio comercial de Patong",
+   "fuente": "Al Jazeera · EFE · Tasnim",
+   "mapa": {
+    "centro": [
+     98.3,
+     7.9
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Thailand"
+    ],
+    "pins": [
+     [
+      98.3,
+      7.89,
+      "PHUKET"
+     ]
+    ]
+   },
+   "fotos": [
+    "1116_h",
+    "1116_i"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

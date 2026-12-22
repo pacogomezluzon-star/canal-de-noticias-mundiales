@@ -1,0 +1,170 @@
+{
+ "fecha": "Martes 15 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Martes",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "India · Mina",
+   "titular": "50 mineros atrapados tras una explosión en una mina de India",
+   "dato": "50",
+   "dato_txt": "mineros atrapados en Chinakuri. Más de 36 h sin contacto con ellos",
+   "fuente": "Reuters · Gulf News · DD News",
+   "mapa": {
+    "centro": [
+     86.85,
+     23.73
+    ],
+    "zoom": 5200,
+    "paises": [
+     "India"
+    ],
+    "pins": [
+     [
+      86.85,
+      23.73,
+      "BENGALA OCC."
+     ]
+    ]
+   },
+   "fotos": [
+    "1215_a4",
+    "1215_a2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Brasil · Amazonía",
+   "titular": "Muere Raoni, el gran jefe indígena de la Amazonía",
+   "dato": "94",
+   "dato_txt": "años. Líder kayapó, recorrió el mundo con Sting en 1989",
+   "fuente": "AFP · Proceso · Ecoticias",
+   "mapa": {
+    "centro": [
+     -54.99,
+     -10.23
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Brazil"
+    ],
+    "pins": [
+     [
+      -54.99,
+      -10.23,
+      "MATO GROSSO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1215_c2",
+    "1215_c3"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "EE. UU. · Florida",
+   "titular": "Un mapache mata a una bebé en una guardería de Florida",
+   "dato": "4",
+   "dato_txt": "meses tenía la bebé. El mapache, de 9 kilos, vivía suelto en la casa",
+   "fuente": "EFE · El Universal · Telemundo",
+   "mapa": {
+    "centro": [
+     -81.51,
+     27.6
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -81.51,
+      27.6,
+      "AVON PARK"
+     ]
+    ]
+   },
+   "fotos": [
+    "1215_d1",
+    "1215_d2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Colombia · Cuba · Nicaragua",
+   "titular": "Colombia rompe relaciones con Cuba y Nicaragua",
+   "dato": "24 h",
+   "dato_txt": "para que los diplomáticos de Cuba y Nicaragua salgan de Colombia",
+   "fuente": "EFE · El Espectador · El Colombiano",
+   "mapa": {
+    "centro": [
+     -74.07,
+     4.71
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Colombia"
+    ],
+    "pins": [
+     [
+      -74.07,
+      4.71,
+      "BOGOTÁ"
+     ]
+    ]
+   },
+   "fotos": [
+    "1215_e1",
+    "1215_e2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Ciberataque",
+   "titular": "Ciberataque a Redsys: hasta medio millón de tarjetas expuestas",
+   "dato": "500.000",
+   "dato_txt": "tarjetas pueden estar afectadas. Algunos bancos ya las bloquean",
+   "fuente": "elDiario.es · Infobae",
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.42
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.7,
+      40.42,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "1215_f1",
+    "1215_f2"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

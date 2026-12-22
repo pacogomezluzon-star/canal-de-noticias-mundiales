@@ -1,0 +1,170 @@
+{
+ "fecha": "Lunes 14 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Lunes",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "China · Terremoto",
+   "titular": "Un terremoto en el noroeste de China deja al menos 62 muertos",
+   "dato": "62",
+   "dato_txt": "muertos en Gansu. Buscan supervivientes entre la nieve, a -3 °C",
+   "fuente": "AP · NPR · The Washington Post",
+   "mapa": {
+    "centro": [
+     105.05,
+     35.69
+    ],
+    "zoom": 5200,
+    "paises": [
+     "China"
+    ],
+    "pins": [
+     [
+      105.05,
+      35.69,
+      "GANSU"
+     ]
+    ]
+   },
+   "fotos": [
+    "1214_a1",
+    "1214_a2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Colombia",
+   "titular": "Matan a 13 personas en una fiesta en el Cauca",
+   "dato": "13",
+   "dato_txt": "muertos, casi todos jóvenes de 18 a 25 años. Hay 22 heridos",
+   "fuente": "EFE · El Universal · BioBioChile",
+   "mapa": {
+    "centro": [
+     -76.31,
+     3.22
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Colombia"
+    ],
+    "pins": [
+     [
+      -76.31,
+      3.22,
+      "PADILLA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1214_c1",
+    "1214_c2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "España · Cataluña",
+   "titular": "Muere Pasqual Maragall, el alcalde de Barcelona 92",
+   "dato": "85",
+   "dato_txt": "años. Expresidente de Cataluña, llevaba años con alzhéimer",
+   "fuente": "El Español · COPE · Diari de Tarragona",
+   "mapa": {
+    "centro": [
+     2.17,
+     41.39
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      2.17,
+      41.39,
+      "BARCELONA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1214_d3",
+    "1214_d2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Irán · Kuwait · EE. UU.",
+   "titular": "Irán ataca con drones una base de Kuwait que usa EE. UU.",
+   "dato": "G20",
+   "dato_txt": "en vísperas de la cumbre que Trump acoge en Miami",
+   "fuente": "Al Jazeera · Times of Israel",
+   "mapa": {
+    "centro": [
+     47.52,
+     29.35
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Kuwait"
+    ],
+    "pins": [
+     [
+      47.52,
+      29.35,
+      "ALI AL SALEM"
+     ]
+    ]
+   },
+   "fotos": [
+    "1214_e1",
+    "1214_e2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "México · Fútbol",
+   "titular": "Cruz Azul, bicampeón: gana a Chivas en los penaltis",
+   "dato": "5-4",
+   "dato_txt": "en penaltis en el estadio Akron. Su undécima liga",
+   "fuente": "Infobae · Vavel · Ruptura360",
+   "mapa": {
+    "centro": [
+     -103.46,
+     20.68
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Mexico"
+    ],
+    "pins": [
+     [
+      -103.46,
+      20.68,
+      "GUADALAJARA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1214_f1",
+    "1214_f2"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

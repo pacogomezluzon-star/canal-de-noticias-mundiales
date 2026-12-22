@@ -1,0 +1,169 @@
+{
+ "fecha": "Jueves 12 nov 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Jueves",
+   "sub": "Mundo · España · en un minuto",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "EE. UU. · Tecnología",
+   "titular": "Jensen Huang dimite como jefe de Nvidia",
+   "dato": "−4,3 %",
+   "dato_txt": "cae la acción de Nvidia al cierre. Colette Kress, CEO interina",
+   "fuente": "CNBC · The Hill · Fox Business",
+   "fotos": [
+    "n1a",
+    "k1d",
+    "n1b",
+    "n1c"
+   ],
+   "mapa": {
+    "centro": [
+     -121.97,
+     37.37
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -121.97,
+      37.37,
+      "SANTA CLARA"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Ucrania · Rusia",
+   "titular": "Pacto para el mayor canje de prisioneros de la guerra",
+   "dato": "2 días",
+   "dato_txt": "de negociación en Abu Dabi, sin avances hacia la paz",
+   "fuente": "NBC News · ABC News · Washington Times",
+   "fotos": [
+    "k2b",
+    "k2a",
+    "n2a",
+    "n2c"
+   ],
+   "mapa": {
+    "centro": [
+     46,
+     42
+    ],
+    "zoom": 1900,
+    "paises": [
+     "Russia",
+     "Ukraine",
+     "United Arab Emirates"
+    ],
+    "pins": [
+     [
+      37.62,
+      55.75,
+      "MOSCÚ"
+     ],
+     [
+      54.37,
+      24.45,
+      "ABU DABI"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "España · Vivienda",
+   "titular": "Sale adelante el decreto contra los desahucios; cae el de alquileres",
+   "dato": "35–34",
+   "dato_txt": "votos en la Diputación Permanente del Congreso",
+   "fuente": "Euronews · Idealista · Deia",
+   "fotos": [
+    "n3a",
+    "n3b"
+   ],
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.7,
+      40.42,
+      "MADRID"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "España · Elecciones",
+   "titular": "Tras la huelga general, arranca la campaña del 29-N",
+   "dato": "14 años",
+   "dato_txt": "sin una huelga general estatal. Sindicatos y patronal discrepan en el seguimiento",
+   "fuente": "EFE · Euronews · Vozpópuli",
+   "fotos": [
+    "n4a",
+    "k4b",
+    "n4b",
+    "n4c"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "México · EE. UU.",
+   "titular": "Trump amenaza con duplicar los aranceles a México",
+   "dato": "×2",
+   "dato_txt": "aranceles si no frena las caravanas, según Trump. Sheinbaum: «ninguna ha llegado»",
+   "fuente": "Expansión · Reforma · Euronews",
+   "fotos": [
+    "k5b",
+    "n5c",
+    "n5a",
+    "n5b"
+   ],
+   "mapa": {
+    "centro": [
+     -104,
+     29
+    ],
+    "zoom": 2300,
+    "paises": [
+     "Mexico",
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -106.45,
+      31.75,
+      "FRONTERA"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

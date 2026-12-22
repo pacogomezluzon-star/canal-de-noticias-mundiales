@@ -1,0 +1,176 @@
+{
+ "fecha": "Sábado 19 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Sábado",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Ecuador y Paraguay · El Niño",
+   "titular": "El Niño deja muertos en Ecuador y Paraguay",
+   "dato": "35",
+   "dato_txt": "muertos: 11 en Ecuador en un día y 24 en Paraguay",
+   "fuente": "AFP · EFE",
+   "mapa": {
+    "centro": [
+     -68.0,
+     -12.0
+    ],
+    "zoom": 1400,
+    "paises": [
+     "Ecuador",
+     "Paraguay"
+    ],
+    "pins": [
+     [
+      -80.41,
+      -0.6,
+      "MANABÍ"
+     ],
+     [
+      -57.63,
+      -25.28,
+      "ASUNCIÓN"
+     ]
+    ]
+   },
+   "fotos": [
+    "1219_a2",
+    "1219_a3"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "México · Desaparecidos",
+   "titular": "Madres buscadoras hallan 16 cuerpos en Mazatlán",
+   "dato": "16",
+   "dato_txt": "cuerpos en fosas clandestinas en 3 días",
+   "fuente": "El Informador · Quadratín",
+   "mapa": {
+    "centro": [
+     -106.41,
+     23.25
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Mexico"
+    ],
+    "pins": [
+     [
+      -106.41,
+      23.25,
+      "MAZATLÁN"
+     ]
+    ]
+   },
+   "fotos": [
+    "1219_b1",
+    "1219_b2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Italia · Naufragio",
+   "titular": "Ya son 19 los muertos en Lampedusa, 9 de ellos niños",
+   "dato": "19",
+   "dato_txt": "muertos, 9 de ellos niños",
+   "fuente": "EFE · ANSA",
+   "mapa": {
+    "centro": [
+     12.6,
+     35.5
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Italy"
+    ],
+    "pins": [
+     [
+      12.6,
+      35.5,
+      "LAMPEDUSA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1219_c1",
+    "1219_c2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Vaticano · Juan Carlos I",
+   "titular": "El papa recibe a Juan Carlos I en el Vaticano",
+   "dato": "2014",
+   "dato_txt": "su última audiencia con un papa",
+   "fuente": "Infobae · The Objective",
+   "mapa": {
+    "centro": [
+     12.45,
+     41.9
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Italy"
+    ],
+    "pins": [
+     [
+      12.45,
+      41.9,
+      "VATICANO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1219_d3",
+    "1219_d2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "Francia · Van Gogh",
+   "titular": "Una foto olvidada revela el funeral de Van Gogh",
+   "dato": "136",
+   "dato_txt": "años después; hallada en Basilea",
+   "fuente": "EFE · Artdaily",
+   "mapa": {
+    "centro": [
+     2.17,
+     49.07
+    ],
+    "zoom": 5200,
+    "paises": [
+     "France"
+    ],
+    "pins": [
+     [
+      2.17,
+      49.07,
+      "AUVERS-SUR-OISE"
+     ]
+    ]
+   },
+   "fotos": [
+    "1219_e1",
+    "1219_e2"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

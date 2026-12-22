@@ -1,0 +1,170 @@
+{
+ "fecha": "Sábado 14 nov 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Sábado",
+   "sub": "Mundo · España · en un minuto",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Irán · Ormuz",
+   "titular": "Irán: dos petroleros explotan al chocar con minas en Ormuz",
+   "dato": "−65 %",
+   "dato_txt": "de tráfico en el estrecho frente a antes de la guerra. Daños sin verificar de forma independiente",
+   "fuente": "gCaptain · ANI · The Manila Times",
+   "mapa": {
+    "centro": [
+     56.3,
+     26.6
+    ],
+    "zoom": 2600,
+    "paises": [
+     "Iran"
+    ],
+    "pins": [
+     [
+      56.3,
+      26.6,
+      "ORMUZ"
+     ]
+    ]
+   },
+   "fotos": [
+    "1114_o2",
+    "1114_o3"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Ucrania · OTAN",
+   "titular": "EE. UU. planteó a Ucrania ceder el Donbás a cambio de la OTAN",
+   "dato": "«No»",
+   "dato_txt": "Zelenski rechaza renunciar a territorio. Es la primera vez que se plantea, según él",
+   "fuente": "CNN · RTÉ · ABC (Australia)",
+   "mapa": {
+    "centro": [
+     35,
+     48.5
+    ],
+    "zoom": 2600,
+    "paises": [
+     "Ukraine"
+    ],
+    "pins": [
+     [
+      37.8,
+      48.0,
+      "DONBÁS"
+     ]
+    ]
+   },
+   "fotos": [
+    "u2a",
+    "u2b"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "EE. UU. · Accidente",
+   "titular": "Un petrolero embiste y hunde un crucero fluvial en Nueva Orleans",
+   "dato": "32",
+   "dato_txt": "heridos en el hospital. Todos los pasajeros fueron rescatados",
+   "fuente": "CNN · NBC News · BBC",
+   "mapa": {
+    "centro": [
+     -90.07,
+     29.95
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -90.07,
+      29.95,
+      "NUEVA ORLEANS"
+     ]
+    ]
+   },
+   "fotos": [
+    "r3b",
+    "r3a"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "EE. UU. · Transporte",
+   "titular": "Caos aéreo: Estados Unidos se queda sin vuelos durante horas",
+   "dato": "+4 horas",
+   "dato_txt": "sin despegues en todo el país y miles de cancelaciones. La Casa Blanca pide 30.000 M$",
+   "fuente": "CNN · NBC News · CBC",
+   "mapa_historia": {
+    "centro": [
+     -98,
+     39
+    ],
+    "zoom": 1500,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -77.04,
+      38.9,
+      "WASHINGTON"
+     ]
+    ]
+   },
+   "fotos": [
+    "a1a",
+    "a1b"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Elecciones 29-N",
+   "titular": "Feijóo eliminaría los ministerios de Vivienda e Igualdad",
+   "dato": "Vivienda",
+   "dato_txt": "dependería de una vicepresidencia, matiza después el candidato del PP",
+   "fuente": "Infobae · El Economista · Noticias de Navarra",
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -8.54,
+      42.88,
+      "SANTIAGO"
+     ]
+    ]
+   },
+   "fotos": [
+    "f5a",
+    "f5b"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

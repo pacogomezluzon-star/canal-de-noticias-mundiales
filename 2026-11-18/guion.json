@@ -1,0 +1,168 @@
+{
+ "fecha": "Miércoles 18 nov 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Miércoles",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Salud · Ébola",
+   "titular": "La OMS mantiene la emergencia mundial por el ébola",
+   "dato": "+10.000",
+   "dato_txt": "casos. El brote empezó en el Congo y ya está en 5 países",
+   "fuente": "OMS · Noticias SIN · Telemundo",
+   "mapa": {
+    "centro": [
+     23.6,
+     -2.9
+    ],
+    "zoom": 2600,
+    "paises": [
+     "Dem. Rep. Congo"
+    ],
+    "pins": [
+     [
+      29.2,
+      0.5,
+      "R. D. CONGO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1118_a",
+    "1118_ga"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Tecnología · Dinero",
+   "titular": "Nvidia gana más que nunca, pero su acción no sube",
+   "dato": "115.800 M$",
+   "dato_txt": "ingresados en tres meses, más del doble que hace un año",
+   "fuente": "Motley Fool · Kiplinger · CNBC",
+   "mapa": {
+    "centro": [
+     -121.96,
+     37.37
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -121.96,
+      37.37,
+      "SILICON VALLEY"
+     ]
+    ]
+   },
+   "fotos": [
+    "n1b",
+    "n1c"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "China · EE. UU. · Rusia",
+   "titular": "Arranca la cumbre de APEC: mañana, Xi, Trump y Putin juntos",
+   "dato": "Jueves",
+   "dato_txt": "primera cumbre a tres. Hoy Xi defendió el comercio abierto",
+   "fuente": "EFE · SCMP · Telemundo",
+   "mapa": {
+    "centro": [
+     114.06,
+     22.54
+    ],
+    "zoom": 2600,
+    "paises": [
+     "China"
+    ],
+    "pins": [
+     [
+      114.06,
+      22.54,
+      "SHENZHEN"
+     ]
+    ]
+   },
+   "fotos": [
+    "1118_b",
+    "1118_gb"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Chile",
+   "titular": "Miles marchan en Santiago contra los recortes de Kast",
+   "dato": "Miles",
+   "dato_txt": "de trabajadores y estudiantes en la Alameda. Habrá más protestas",
+   "fuente": "Cooperativa · Pauta · Radio Agricultura",
+   "mapa": {
+    "centro": [
+     -70.65,
+     -33.45
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Chile"
+    ],
+    "pins": [
+     [
+      -70.65,
+      -33.45,
+      "SANTIAGO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1118_gc"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Salario",
+   "titular": "España sube el salario mínimo a 1.286 euros",
+   "dato": "1.286 €",
+   "dato_txt": "al mes en 2027, y seguirá sin pagar IRPF",
+   "fuente": "EFE · 3Cat",
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.69,
+      40.41,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "1118_gd"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

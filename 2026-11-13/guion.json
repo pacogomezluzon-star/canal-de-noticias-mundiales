@@ -1,0 +1,173 @@
+{
+ "fecha": "Viernes 13 nov 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Viernes",
+   "sub": "Mundo · España · en un minuto",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Mundo · Tecnología",
+   "titular": "Apagón mundial de Microsoft: caen Outlook, Teams y 365",
+   "dato": "140.000",
+   "dato_txt": "avisos de usuarios en 74 países. Microsoft: «no ha sido un ciberataque»",
+   "fuente": "CNN · Al Jazeera · Yahoo News",
+   "mapa": {
+    "centro": [
+     -122.13,
+     47.64
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -122.13,
+      47.64,
+      "REDMOND"
+     ]
+    ]
+   },
+   "fotos": [
+    "m1c",
+    "m1b"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Irán · Nuclear",
+   "titular": "El OIEA no sabe dónde están 400 kilos de uranio de Irán",
+   "dato": "+400 kg",
+   "dato_txt": "de uranio al 60 %, casi apto para armas. Sin inspecciones desde junio de 2025",
+   "fuente": "The National · Bloomberg · Report.az",
+   "mapa": {
+    "centro": [
+     52.5,
+     32.5
+    ],
+    "zoom": 2600,
+    "paises": [
+     "Iran"
+    ],
+    "pins": [
+     [
+      51.67,
+      32.65,
+      "ISFAHÁN"
+     ]
+    ]
+   },
+   "fotos": [
+    "i2a"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Música · España",
+   "titular": "Rosalía arrasa en los Latin Grammy con seis premios",
+   "dato": "3 veces",
+   "dato_txt": "Álbum del Año: primera mujer en conseguirlo, ahora con «LUX»",
+   "fuente": "El Tiempo · Cooperativa · Stereogum",
+   "mapa": {
+    "centro": [
+     -115.17,
+     36.12
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -115.17,
+      36.12,
+      "LAS VEGAS"
+     ]
+    ]
+   },
+   "fotos": [
+    "r3a",
+    "r3c",
+    "r3b"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "España · Elecciones 29-N",
+   "titular": "Arranca la campaña: el PP lidera las encuestas, el CIS da ventaja al PSOE",
+   "dato": "16 días",
+   "dato_txt": "hasta las elecciones generales del 29 de noviembre",
+   "fuente": "El Español · France 24 · BioBioChile",
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.7,
+      40.42,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "k4b",
+    "n4b",
+    "n4c",
+    "n3a"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "EE. UU. · Espacio",
+   "titular": "SpaceX intentará atrapar el cohete y la nave Starship",
+   "dato": "Vuelo 15",
+   "dato_txt": "despega esta noche desde Starbase (Texas). Nunca se ha recuperado entero",
+   "fuente": "CNN · ABC News · CBC",
+   "mapa": {
+    "centro": [
+     -97.16,
+     25.99
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -97.16,
+      25.99,
+      "STARBASE"
+     ]
+    ]
+   },
+   "fotos": [
+    "s5b",
+    "s5a",
+    "s5c"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

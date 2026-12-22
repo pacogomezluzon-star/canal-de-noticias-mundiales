@@ -1,0 +1,170 @@
+{
+ "fecha": "Miércoles 16 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Miércoles",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Colombia · Ataque",
+   "titular": "Ataque con dron en las fiestas de Inzá",
+   "dato": "69",
+   "dato_txt": "heridos, casi todos jóvenes",
+   "fuente": "El Espectador · La Jornada",
+   "mapa": {
+    "centro": [
+     -76.06,
+     2.55
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Colombia"
+    ],
+    "pins": [
+     [
+      -76.06,
+      2.55,
+      "INZÁ"
+     ]
+    ]
+   },
+   "fotos": [
+    "1216_a1",
+    "1216_a2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "India · Mina",
+   "titular": "18 mineros muertos en la mina de Chinakuri",
+   "dato": "18",
+   "dato_txt": "muertos y decenas atrapados",
+   "fuente": "EFE · Infobae",
+   "mapa": {
+    "centro": [
+     86.98,
+     23.68
+    ],
+    "zoom": 5200,
+    "paises": [
+     "India"
+    ],
+    "pins": [
+     [
+      86.98,
+      23.68,
+      "CHINAKURI"
+     ]
+    ]
+   },
+   "fotos": [
+    "1216_c3",
+    "1216_c2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Nueva Zelanda · Justicia",
+   "titular": "Detenido 16 años después por Pike River",
+   "dato": "29",
+   "dato_txt": "cargos de homicidio",
+   "fuente": "RNZ · Al Jazeera",
+   "mapa": {
+    "centro": [
+     171.47,
+     -42.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "New Zealand"
+    ],
+    "pins": [
+     [
+      171.47,
+      -42.2,
+      "PIKE RIVER"
+     ]
+    ]
+   },
+   "fotos": [
+    "1216_e4",
+    "1216_e1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "España · Adiós",
+   "titular": "Barcelona despide a Pasqual Maragall",
+   "dato": "85",
+   "dato_txt": "años, alcalde de Barcelona 92",
+   "fuente": "3Cat · Ara",
+   "mapa": {
+    "centro": [
+     2.17,
+     41.39
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      2.17,
+      41.39,
+      "BARCELONA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1216_g2",
+    "1216_g1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Pensiones",
+   "titular": "Las pensiones suben un 3,5 % en 2027",
+   "dato": "3,5 %",
+   "dato_txt": "subida general; mínimas hasta 14 %",
+   "fuente": "La Moncloa · Público",
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.42
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.7,
+      40.42,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "1216_i1",
+    "1216_i2"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}

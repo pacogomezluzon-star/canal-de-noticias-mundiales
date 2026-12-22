@@ -1,0 +1,170 @@
+{
+ "fecha": "Domingo 13 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Domingo",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Colombia",
+   "titular": "Drones con explosivos matan a 6 soldados en el Catatumbo",
+   "dato": "6",
+   "dato_txt": "militares muertos en Ábrego. También hubo ataques en Bolívar",
+   "fuente": "EFE · Teleamazonas · UnoTV",
+   "mapa": {
+    "centro": [
+     -73.22,
+     8.08
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Colombia"
+    ],
+    "pins": [
+     [
+      -73.22,
+      8.08,
+      "ÁBREGO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1213_i2",
+    "1213_j1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Serbia",
+   "titular": "Ya son 13 los muertos por la explosión de Barič",
+   "dato": "~1.800",
+   "dato_txt": "heridos por la explosión cerca de Belgrado",
+   "fuente": "Infobae · Anadolu",
+   "mapa": {
+    "centro": [
+     20.38,
+     44.65
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Serbia"
+    ],
+    "pins": [
+     [
+      20.38,
+      44.65,
+      "BARIČ"
+     ]
+    ]
+   },
+   "fotos": [
+    "1213_d5",
+    "1213_d2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Fútbol · Mundial sub-17",
+   "titular": "Italia gana a España (3-1) la final del Mundial sub-17",
+   "dato": "1.er",
+   "dato_txt": "título de Italia. España pierde su 5.ª final en la categoría",
+   "fuente": "La Razón · Heraldo de México · Teleamazonas",
+   "mapa": {
+    "centro": [
+     51.53,
+     25.29
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Qatar"
+    ],
+    "pins": [
+     [
+      51.53,
+      25.29,
+      "DOHA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1213_e1",
+    "1213_f1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "España",
+   "titular": "Sánchez y Feijóo se reúnen este lunes en La Moncloa",
+   "dato": "10:00",
+   "dato_txt": "del lunes: primera cita para el traspaso de poderes tras el 29-N",
+   "fuente": "Vozpópuli · Diari Més · Artículo 14",
+   "mapa": {
+    "centro": [
+     -3.73,
+     40.44
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.73,
+      40.44,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "1213_g1",
+    "1213_h1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "Argentina · Fútbol",
+   "titular": "River Plate, campeón del Clausura en los penaltis",
+   "dato": "4-2",
+   "dato_txt": "en penaltis ante Rosario Central. Beltrán paró dos",
+   "fuente": "Minutouno · Subrayado · El Nacional",
+   "mapa": {
+    "centro": [
+     -57.95,
+     -34.92
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Argentina"
+    ],
+    "pins": [
+     [
+      -57.95,
+      -34.92,
+      "LA PLATA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1213_b1",
+    "1213_l2"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto"
+  }
+ ]
+}
