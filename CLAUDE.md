@@ -682,3 +682,16 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   Descartadas por personas sin identificar en primer plano: 1222_b2 (calle de Saná) y 1222_d1 (Wikiencuentro, grupo). Openverse 429 todo el rato.
   IG contenedor 18151525297590444 creado a las 18:57Z; send_later 21:45 (trig_01Bt821JyrTMQpFXhgdGfVbH). YouTube sigue suspendido.
   22/12 publicado: Instagram https://www.instagram.com/reel/DhQwAXzvv36/ (20:53:26Z; el worker se reinició y se publicó 8 min tarde). YouTube no (suspendido). Trozos de Drive en la papelera.
+- 23/12: MATEO vuelve a ir (1 toma, 495 créditos, 67,3 s) + scribe. FILTRO: Reel 22/12 (huaico en Puno, catástrofe con vehículos) 15.729 visitas,
+  2 compartidos (<5), 18 guardados, 52,7 s de media (el mejor tiempo medio) → NO pasa → vetado abrir con catástrofe natural/accidente de tráfico.
+  IG 12.145 seguidores. Apertura: muere Clint Eastwood a los 96 (famoso muy conocido; CBS News, El Español, La Nación, Milenio; murió el 22/12 en
+  Carmel). Luego: Rusia bombardea Zaporiyia y Kiev horas antes de la tregua de Navidad, al menos 10 muertos, una madre de 34 y sus hijas de 11 y 13
+  (EFE, AFP); choque frontal de autobuses en la Veracruz-Xalapa, al menos 3 muertos (N+ dice 4) y ~30 heridos (Excélsior, Heraldo, N+); crecida del río
+  Paraguay en Formosa, +2.000 familias evacuadas (Infobae 23/12, elDiarioAR); helicóptero antialudes estrellado junto a la Bonaigua, 3 muertos (Infobae,
+  Crónica Global, Nevasport). Sin política. Descartados: músico Jonathan Meléndez (era de septiembre), CJNG en Michoacán, ataque paquistaní en Paktika,
+  NYT sobre ataques a Cuba (1 fuente), sismo 4,7 en Granada.
+  Fotos: Commons con directo.py, 429 casi constantes (~1 foto cada 2-3 min, 4 pasadas): Eastwood 2015 (Gary Harrington, Ejército de EE. UU., DP) y
+  2011 (DoD, DP), ayuntamiento de Zaporiyia (Brücke-Osteuropa, DP) + fábricas junto al Dniéper, vista desde un autobús entrando en Xalapa, río Paraguay
+  en Formosa, Bonaigua nevada y en verano. Veracruz y Formosa con UNA sola foto (no bajó ninguna más). 1223_b2 descartada (tienda con un hombre).
+  Openverse 429 todo el rato. Si Commons está así, prioriza en plan.json las noticias sin foto (directo.py baja en el orden del plan).
+  IG contenedor 18151620349590444 creado a las 19:14Z; send_later 21:45 (trig_015DEBTMrCDiQHWdv8sgVGEJ). YouTube sigue suspendido.
