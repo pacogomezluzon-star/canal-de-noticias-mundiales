@@ -695,3 +695,4 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   en Formosa, Bonaigua nevada y en verano. Veracruz y Formosa con UNA sola foto (no bajó ninguna más). 1223_b2 descartada (tienda con un hombre).
   Openverse 429 todo el rato. Si Commons está así, prioriza en plan.json las noticias sin foto (directo.py baja en el orden del plan).
   IG contenedor 18151620349590444 creado a las 19:14Z; send_later 21:45 (trig_015DEBTMrCDiQHWdv8sgVGEJ). YouTube sigue suspendido.
+  23/12 publicado: Instagram https://www.instagram.com/reel/DhTWu-kqmkr/ (20:47:14Z). YouTube no (suspendido). Trozos de Drive en la papelera.
