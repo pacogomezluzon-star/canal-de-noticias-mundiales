@@ -1,0 +1,169 @@
+{
+ "fecha": "Jueves 24 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Jueves",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Perú · Alud",
+   "titular": "El alud de Puno ya deja 61 muertos y 60 desaparecidos",
+   "dato": "10.000",
+   "dato_txt": "vecinos incomunicados; la ayuda llega en helicóptero",
+   "fuente": "Indeci vía EFE · BioBioChile",
+   "mapa": {
+    "centro": [
+     -70.43,
+     -13.43
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Peru"
+    ],
+    "pins": [
+     [
+      -70.43,
+      -13.43,
+      "SAN GABÁN"
+     ]
+    ]
+   },
+   "fotos": [
+    "1224_a2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "México · Accidente",
+   "titular": "Una combi cae a un barranco en Unión Juárez, Chiapas",
+   "dato": "13",
+   "dato_txt": "muertos, entre ellos tres menores, y nueve heridos graves",
+   "fuente": "El Universal · Excélsior",
+   "mapa": {
+    "centro": [
+     -92.08,
+     15.06
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Mexico"
+    ],
+    "pins": [
+     [
+      -92.08,
+      15.06,
+      "UNIÓN JUÁREZ"
+     ]
+    ]
+   },
+   "fotos": [
+    "1224_c1",
+    "1224_c2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Pakistán · Atentado",
+   "titular": "Un suicida se hace estallar en un funeral en Pakistán",
+   "dato": "27",
+   "dato_txt": "muertos al menos y más de 50 heridos",
+   "fuente": "Al Jazeera · AFP",
+   "mapa": {
+    "centro": [
+     71.4,
+     33.91
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Pakistan"
+    ],
+    "pins": [
+     [
+      71.4,
+      33.91,
+      "BARA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1224_d1",
+    "1224_d2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Ucrania · Tregua",
+   "titular": "Empieza la primera tregua de Navidad de la guerra",
+   "dato": "48",
+   "dato_txt": "horas de alto el fuego, hasta el sábado 26",
+   "fuente": "AP · EFE",
+   "mapa": {
+    "centro": [
+     30.52,
+     50.45
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Ukraine"
+    ],
+    "pins": [
+     [
+      30.52,
+      50.45,
+      "KIEV"
+     ]
+    ]
+   },
+   "fotos": [
+    "1224_e1",
+    "1224_e2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Nieve",
+   "titular": "Nochebuena con frío y nieve en las carreteras",
+   "dato": "-5,7",
+   "dato_txt": "grados en el puerto del Pico, la mínima de España",
+   "fuente": "EFE · El Debate",
+   "mapa": {
+    "centro": [
+     -5.01,
+     40.32
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -5.01,
+      40.32,
+      "PUERTO DEL PICO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1224_f1"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto",
+   "fotos": []
+  }
+ ]
+}

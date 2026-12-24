@@ -696,3 +696,19 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   Openverse 429 todo el rato. Si Commons está así, prioriza en plan.json las noticias sin foto (directo.py baja en el orden del plan).
   IG contenedor 18151620349590444 creado a las 19:14Z; send_later 21:45 (trig_015DEBTMrCDiQHWdv8sgVGEJ). YouTube sigue suspendido.
   23/12 publicado: Instagram https://www.instagram.com/reel/DhTWu-kqmkr/ (20:47:14Z). YouTube no (suspendido). Trozos de Drive en la papelera.
+- 24/12: MATEO (1 toma, 502 créditos, 68,6 s) + scribe. FILTRO: Reel 23/12 (muerte de Clint Eastwood, famoso) 38.720 visitas, 42 compartidos,
+  62 guardados, 47,4 s → pasa (los famosos muy conocidos siguen funcionando). IG 14.012 seguidores (+1.900).
+  Apertura: el alud de San Gabán (Puno) sube a 61 muertos, 60 desaparecidos y 59 heridos; >10.000 incomunicados (Indeci vía EFE; RCN, BioBioChile,
+  Excélsior). Es la misma tragedia que abrió el 22/12 (entonces 23 muertos): el salto de cifra la hace nueva. Luego: combi de Transportes Tacaná al
+  barranco en Unión Juárez (Chiapas), 13 muertos (3 menores) y 9 heridos graves (El Universal, Excélsior, Informador); suicida en un funeral en Bara
+  (Khyber, Pakistán), al menos 27 muertos y +50 heridos (Al Jazeera/AFP, Express Tribune); empieza la primera tregua de Navidad de la guerra, 48 h
+  hasta el 26 (AP, EFE; única de política); Nochebuena con nieve (cadenas en 16-19 carreteras, casi todas de Huesca) y -5,7 °C en el puerto del Pico
+  (EFE vía Infobae, El Debate). España floja otra vez: sin sucesos nacionales fuertes de hoy.
+  Descartados: Patrick Stewart (murió en OCTUBRE; un listado de fin de año lo mezclaba), petroleros en Ormuz (era del 14/12), tormenta de Nochebuena
+  en EE. UU. (800 cancelaciones; quedó fuera por la regla de España), discurso del rey (a las 21:00, contenido desconocido al producir).
+  Fotos: Commons con directo.py (429 a ratos): altiplano de Puno con alpacas («Puno region.jpg»), volcán Tacaná (Eduardo Robles Pacheco, CC BY 2.0)
+  y Unión Juárez, Bab-e-Khyber ×2 (Muhammad Imran Saeed CC BY 2.5; la 2.ª lleva una marca de agua pequeña), árbol de Navidad de Kiev 2019 (KressInsel)
+  y 2021, mar de nubes en el puerto del Pico. Perú y España con UNA foto: «Nevado Allincapac.jpg» solo mide 960x304 (inservible en vertical) y
+  «Ruta interoceánica Brasil-Perú» es la frontera de Acre (lejos de Puno): descartadas. Openverse 429 todo el rato.
+  Mapa de la tregua: solo "Ukraine" (con "Russia" el país rojo tapaba medio globo).
+  IG contenedor 18151716982590444 creado a las 18:41Z; send_later 21:45 (trig_01SWh8wsu5cgWS9qSBP5fmFY). YouTube sigue suspendido.
