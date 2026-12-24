@@ -712,3 +712,4 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   «Ruta interoceánica Brasil-Perú» es la frontera de Acre (lejos de Puno): descartadas. Openverse 429 todo el rato.
   Mapa de la tregua: solo "Ukraine" (con "Russia" el país rojo tapaba medio globo).
   IG contenedor 18151716982590444 creado a las 18:41Z; send_later 21:45 (trig_01SWh8wsu5cgWS9qSBP5fmFY). YouTube sigue suspendido.
+  24/12 publicado: Instagram https://www.instagram.com/reel/DhV3xfcT-R3/ (20:45:59Z). YouTube no (suspendido). Trozos de Drive en la papelera.
