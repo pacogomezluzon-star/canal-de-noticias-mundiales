@@ -1,0 +1,166 @@
+{
+ "fecha": "Viernes 25 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Viernes",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Nigeria · Estampida",
+   "titular": "Un falso reparto de arroz por Navidad acaba en estampida",
+   "dato": "19",
+   "dato_txt": "muertos al menos, 15 de ellos mujeres, y 12 heridos",
+   "fuente": "Reuters · Policía de Cross River",
+   "mapa": {
+    "centro": [
+     8.33,
+     4.95
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Nigeria"
+    ],
+    "pins": [
+     [
+      8.33,
+      4.95,
+      "CALABAR"
+     ]
+    ]
+   },
+   "fotos": [
+    "1225_a1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "R. Dominicana · Navidad",
+   "titular": "La Navidad deja nueve muertos en República Dominicana",
+   "dato": "278",
+   "dato_txt": "afectados, sobre todo en accidentes de tráfico",
+   "fuente": "COE vía Diario Libre · 7dias",
+   "mapa": {
+    "centro": [
+     -69.93,
+     18.48
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Dominican Rep."
+    ],
+    "pins": [
+     [
+      -69.93,
+      18.48,
+      "SANTO DOMINGO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1225_b1",
+    "1225_b2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Vaticano · Navidad",
+   "titular": "León XIV pide despertar ante el sufrimiento de los niños",
+   "dato": "1.ª",
+   "dato_txt": "bendición Urbi et Orbi de Navidad de su pontificado",
+   "fuente": "COPE · La Nación",
+   "mapa": {
+    "centro": [
+     12.45,
+     41.9
+    ],
+    "zoom": 5200,
+    "paises": [],
+    "pins": [
+     [
+      12.45,
+      41.9,
+      "VATICANO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1225_c2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Ucrania · Tregua",
+   "titular": "Un ataque ruso mata a dos personas en plena tregua",
+   "dato": "2",
+   "dato_txt": "muertos y seis heridos en Donetsk en el primer día",
+   "fuente": "AP · Infobae",
+   "mapa": {
+    "centro": [
+     37.55,
+     48.73
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Ukraine"
+    ],
+    "pins": [
+     [
+      37.55,
+      48.73,
+      "DONETSK"
+     ]
+    ]
+   },
+   "fotos": [
+    "1225_d1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Rey",
+   "titular": "El rey recuerda a las víctimas de Adamuz y Urda",
+   "dato": "13.º",
+   "dato_txt": "mensaje de Navidad de Felipe VI: pide respeto y concordia",
+   "fuente": "EFE · Telecinco",
+   "mapa": {
+    "centro": [
+     -3.71,
+     40.42
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.71,
+      40.42,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "1225_e1",
+    "1225_e2"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto",
+   "fotos": []
+  }
+ ]
+}

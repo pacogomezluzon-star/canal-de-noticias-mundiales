@@ -713,3 +713,14 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   Mapa de la tregua: solo "Ukraine" (con "Russia" el país rojo tapaba medio globo).
   IG contenedor 18151716982590444 creado a las 18:41Z; send_later 21:45 (trig_01SWh8wsu5cgWS9qSBP5fmFY). YouTube sigue suspendido.
   24/12 publicado: Instagram https://www.instagram.com/reel/DhV3xfcT-R3/ (20:45:59Z). YouTube no (suspendido). Trozos de Drive en la papelera.
+- 25/12 (Navidad): MATEO (1 toma, 514 créditos, 68,7 s) + scribe. FILTRO: Reel 24/12 (alud de Puno, actualización) 14.653 visitas, 5 compartidos,
+  34 guardados, 47,1 s → pasa justo (5 compartidos). Ojo: una actualización de una tragedia ya contada rinde mucho menos que la primera vez
+  (22/12: 16.165; 24/12: 14.653) y que un famoso (23/12 Eastwood: 39.286). IG 14.229 seguidores (+217).
+  Apertura: estampida en Calabar (Nigeria) por un falso reparto de arroz: 19 muertos (15 mujeres) y 12 heridos (Reuters vía US News, Geo, Infobae).
+  Luego: balance de Navidad en R. Dominicana, 9 muertos y 278 afectados (COE vía Diario Libre, 7dias); primer Urbi et Orbi de León XIV (COPE, La Nación,
+  Dallas News); ataque ruso con 2 muertos en Donetsk durante la tregua (AP/US News, Infobae); mensaje de Nochebuena del rey con Adamuz y Urda (EFE/El
+  Progreso, Telecinco, La Región). Día de Navidad flojo: pocos sucesos grandes en Latinoamérica (solo casos sueltos en Ecatepec, Siuna, Honduras).
+  Fotos: Commons con directo.py (OJO: en plan.json el "title" va SIN el prefijo "File:"; con él da 404). Calabar Duke Town (960x540); el «Calabar Banner»
+  mide 1280x183 → descartado. Av. 27 de Febrero (Ronny Medina) y Zona Colonial de Santo Domingo; León XIV en el balcón (Pope Leo XIV 2.jpg; «on the
+  loggia.jpg» parecía de otro papa → descartada); Kramatorsk nevado (Donetsk); Palacio Real ×2. Nigeria, Vaticano y Ucrania con UNA foto.
+  IG contenedor 18151836997590444 creado a las 18:46Z; send_later 21:45 (trig_01XDSEPrcjv1iWqnpNSNx3Ln). YouTube sigue suspendido.
