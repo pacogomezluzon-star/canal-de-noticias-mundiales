@@ -724,3 +724,4 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   mide 1280x183 → descartado. Av. 27 de Febrero (Ronny Medina) y Zona Colonial de Santo Domingo; León XIV en el balcón (Pope Leo XIV 2.jpg; «on the
   loggia.jpg» parecía de otro papa → descartada); Kramatorsk nevado (Donetsk); Palacio Real ×2. Nigeria, Vaticano y Ucrania con UNA foto.
   IG contenedor 18151836997590444 creado a las 18:46Z; send_later 21:45 (trig_01XDSEPrcjv1iWqnpNSNx3Ln). YouTube sigue suspendido.
+  25/12 publicado: Instagram https://www.instagram.com/reel/DhYdGiMOTwY/ (20:46:06Z). YouTube no (suspendido). Trozos de Drive en la papelera.
