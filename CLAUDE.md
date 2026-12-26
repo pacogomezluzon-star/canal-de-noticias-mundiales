@@ -737,3 +737,4 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   skyline solo 500x375 → descartada), unidad de tratamiento del ébola + foto CDC de 1976 (Zaire), Kiev skyline + apagón en Kiev, Sant Llorenç.
   Paraguay y España con UNA foto.
   IG contenedor 18151935529590444 creado a las 18:55Z; send_later 21:45 (trig_01R8mJrb8CDgq8vf1PJVxGe9). YouTube sigue suspendido.
+  26/12 publicado: Instagram https://www.instagram.com/reel/DhbC9UGtI8V/ (20:45:58Z). YouTube no (suspendido). Trozos de Drive en la papelera.
