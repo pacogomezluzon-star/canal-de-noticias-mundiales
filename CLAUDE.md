@@ -725,3 +725,15 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   loggia.jpg» parecía de otro papa → descartada); Kramatorsk nevado (Donetsk); Palacio Real ×2. Nigeria, Vaticano y Ucrania con UNA foto.
   IG contenedor 18151836997590444 creado a las 18:46Z; send_later 21:45 (trig_01XDSEPrcjv1iWqnpNSNx3Ln). YouTube sigue suspendido.
   25/12 publicado: Instagram https://www.instagram.com/reel/DhYdGiMOTwY/ (20:46:06Z). YouTube no (suspendido). Trozos de Drive en la papelera.
+- 26/12: MATEO (1 toma, 493 créditos, 68,2 s) + scribe. FILTRO: Reel 25/12 (estampida en Nigeria) 21.719 visitas pero solo 3 compartidos
+  → NO pasa (<5 compartidos): hoy vetada la apertura de "tragedia lejana en África/mundo". IG 14.504 seguidores (+275).
+  Apertura: catástrofe en LATAM: incendio en la residencia de ancianos Lírio do Campo de Porto Belo (Santa Catarina, Brasil) en la noche de Navidad,
+  14 muertos y 7 rescatados (Agência Brasil, NSC Total). Luego: el río Paraguay bate en Asunción el récord de 1983 (9,03 m), 28 muertos y 56.355 en
+  albergues (ABC Color, La Nación, El Tiempo); ébola en el Congo supera los 7.000 muertos (7.021), 2.º brote más mortal (AP vía WaPo/PBS, Reuters vía
+  Irish Times); Rusia ataca Kiev nada más acabar la tregua, 1 muerto, 13 heridos, +3.000 edificios sin calefacción (AP, Reuters, France 24);
+  España: niño de 4 años ahogado en una piscina en Son Carrió, Mallorca (Guardia Civil vía EFE/Infobae; España floja otra vez).
+  Descartados: El Niño "200 muertos en Latinoamérica" (balance agregado de EFE, ya cubierto por Paraguay), protestas de Hasina, incendio en Nueva Zelanda.
+  Fotos: Commons con directo.py (429 constantes; se cortó a los 400 s y hubo que relanzarlo). Porto Belo ×2 (atardeceres), río Paraguay (Asunción
+  skyline solo 500x375 → descartada), unidad de tratamiento del ébola + foto CDC de 1976 (Zaire), Kiev skyline + apagón en Kiev, Sant Llorenç.
+  Paraguay y España con UNA foto.
+  IG contenedor 18151935529590444 creado a las 18:55Z; send_later 21:45 (trig_01R8mJrb8CDgq8vf1PJVxGe9). YouTube sigue suspendido.

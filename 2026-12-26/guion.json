@@ -1,0 +1,169 @@
+{
+ "fecha": "Sábado 26 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Sábado",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Brasil · Incendio",
+   "titular": "Un incendio en una residencia de ancianos mata a 14 personas",
+   "dato": "14",
+   "dato_txt": "muertos en la noche de Navidad; siete rescatados con vida",
+   "fuente": "Agência Brasil · NSC Total",
+   "mapa": {
+    "centro": [
+     -48.55,
+     -27.16
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Brazil"
+    ],
+    "pins": [
+     [
+      -48.55,
+      -27.16,
+      "PORTO BELO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1226_a1",
+    "1226_a2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Paraguay · Inundaciones",
+   "titular": "El río Paraguay bate un récord de hace 43 años",
+   "dato": "9,03 m",
+   "dato_txt": "en Asunción; 28 muertos y más de 56.000 personas en albergues",
+   "fuente": "ANNP vía ABC Color · La Nación",
+   "mapa": {
+    "centro": [
+     -57.64,
+     -25.28
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Paraguay"
+    ],
+    "pins": [
+     [
+      -57.64,
+      -25.28,
+      "ASUNCIÓN"
+     ]
+    ]
+   },
+   "fotos": [
+    "1226_b2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Congo · Ébola",
+   "titular": "El brote de ébola del Congo supera los 7.000 muertos",
+   "dato": "7.021",
+   "dato_txt": "muertos: ya es el segundo brote más mortal de la historia",
+   "fuente": "AP · Reuters",
+   "mapa": {
+    "centro": [
+     29.2,
+     0.5
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Dem. Rep. Congo"
+    ],
+    "pins": [
+     [
+      29.2,
+      0.5,
+      "ESTE DEL CONGO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1226_c1",
+    "1226_c2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Ucrania · Ataque",
+   "titular": "Rusia ataca Kiev nada más acabar la tregua de Navidad",
+   "dato": "3.000",
+   "dato_txt": "edificios sin calefacción; un muerto y 13 heridos",
+   "fuente": "AP · Reuters",
+   "mapa": {
+    "centro": [
+     30.52,
+     50.45
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Ukraine"
+    ],
+    "pins": [
+     [
+      30.52,
+      50.45,
+      "KIEV"
+     ]
+    ]
+   },
+   "fotos": [
+    "1226_d1",
+    "1226_d2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Suceso",
+   "titular": "Un niño de cuatro años muere ahogado en una piscina en Mallorca",
+   "dato": "4",
+   "dato_txt": "años tenía el niño; pasaba el día con su madre y sus hermanos",
+   "fuente": "Guardia Civil vía EFE · Infobae",
+   "mapa": {
+    "centro": [
+     3.29,
+     39.58
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      3.29,
+      39.58,
+      "SON CARRIÓ"
+     ]
+    ]
+   },
+   "fotos": [
+    "1226_e1"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto",
+   "fotos": []
+  }
+ ]
+}
