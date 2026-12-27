@@ -751,3 +751,4 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   Universidad de Yaundé I, Beirut skyline (Vyacheslav Argenberg), sede de la DGT (Zarateman, CC0). Camerún, Líbano y España con UNA foto.
   Créditos sin autor verificado: render2.credit_text ya no deja «Foto:  ·» vacío cuando falta el autor (omite los campos vacíos).
   IG contenedor 18152039776590444 creado a las 19:13Z; send_later 21:45 (trig_01PsxFw14p9GxSPXZkHoAaKT). YouTube sigue suspendido.
+  27/12 publicado: Instagram https://www.instagram.com/reel/DhdpvaEhH_y/ (21:29:27Z; el worker se reinició a la hora de publicar y salió 44 min tarde). YouTube no (suspendido). Trozos de Drive en la papelera.
