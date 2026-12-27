@@ -72,7 +72,8 @@ def credit_text(pid):
         return "Gráfico: Minuto Mundi"
     au = (c.get("author") or "").replace("\n", " ").strip()
     src = "Flickr" if c.get("source") == "flickr" else "Wikimedia Commons"
-    return f"Foto: {au[:40]} · {c.get('lic','')} · {src}"
+    parts = [x for x in (au[:40], c.get('lic', ''), src) if x]
+    return "Foto: " + " · ".join(parts)
 
 
 def draw_news(img, seg, lt, sd, dato_lt=None):

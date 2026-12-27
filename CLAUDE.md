@@ -738,3 +738,16 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   Paraguay y España con UNA foto.
   IG contenedor 18151935529590444 creado a las 18:55Z; send_later 21:45 (trig_01R8mJrb8CDgq8vf1PJVxGe9). YouTube sigue suspendido.
   26/12 publicado: Instagram https://www.instagram.com/reel/DhbC9UGtI8V/ (20:45:58Z). YouTube no (suspendido). Trozos de Drive en la papelera.
+- 27/12: MATEO (1 toma, 509 créditos, 71,7 s) + scribe. FILTRO: Reel 26/12 (incendio en la residencia de Porto Belo, catástrofe LatAm) 19.150 visitas,
+  12 compartidos, 23 guardados, 41,3 s → pasa. IG 14.973 seguidores (+469).
+  Apertura: catástrofe en LATAM: naufraga frente a Esmeraldas (Ecuador) una lancha con familias que viajaban por mar para esquivar los deslaves,
+  6 muertos y 3 desaparecidos (una adolescente de 13); los deslizamientos ya dejan 18 muertos en la provincia (El Universo, El Comercio, Extra, AP).
+  Luego: ola de calor en Tarija (Bolivia), 13 muertos en Bermejo y Villa Montes, 44,3 °C (Sedes vía Unitel, La Razón, ABI); estampida a las puertas
+  del estadio militar de Yaundé antes del concierto de Tiakola, 21 muertos (EFE/Infobae, El Comercio); Israel mata cerca de Beirut al jefe militar de
+  Hezbolá, su ataque más cercano a la capital desde junio (Al Jazeera, NPR, Times of Israel; única de política/militar); España: la sede y la app de la
+  DGT siguen caídas 6 días tras un ciberataque, plazos congelados (Xataka, El Español).
+  Descartados: maniobras Cuba-EE. UU. (del 22/12), paseo espacial de la NASA, funeral en Pakistán (antiguo), balance agregado de El Niño.
+  Fotos: Commons con directo.py (timeout 900; 429 constantes): Esmeraldas ×2, puente sobre el Pilcomayo e iglesia de Villa Montes, entrada de la
+  Universidad de Yaundé I, Beirut skyline (Vyacheslav Argenberg), sede de la DGT (Zarateman, CC0). Camerún, Líbano y España con UNA foto.
+  Créditos sin autor verificado: render2.credit_text ya no deja «Foto:  ·» vacío cuando falta el autor (omite los campos vacíos).
+  IG contenedor 18152039776590444 creado a las 19:13Z; send_later 21:45 (trig_01PsxFw14p9GxSPXZkHoAaKT). YouTube sigue suspendido.

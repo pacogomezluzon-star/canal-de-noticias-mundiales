@@ -1,0 +1,168 @@
+{
+ "fecha": "Domingo 27 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Domingo",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Ecuador · Naufragio",
+   "titular": "Naufraga una lancha con familias que huían de los deslaves",
+   "dato": "6",
+   "dato_txt": "muertos y tres desaparecidos, entre ellos una adolescente de 13 años",
+   "fuente": "El Universo · El Comercio",
+   "mapa": {
+    "centro": [
+     -79.65,
+     0.96
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Ecuador"
+    ],
+    "pins": [
+     [
+      -79.65,
+      0.96,
+      "ESMERALDAS"
+     ]
+    ]
+   },
+   "fotos": [
+    "1227_a1",
+    "1227_a2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Bolivia · Calor",
+   "titular": "Una ola de calor deja 13 muertos en Tarija",
+   "dato": "44,3 °C",
+   "dato_txt": "en Villa Montes, con una sensación térmica de más de 47",
+   "fuente": "Sedes Tarija vía Unitel · La Razón",
+   "mapa": {
+    "centro": [
+     -63.47,
+     -21.26
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Bolivia"
+    ],
+    "pins": [
+     [
+      -63.47,
+      -21.26,
+      "VILLA MONTES"
+     ]
+    ]
+   },
+   "fotos": [
+    "1227_b1",
+    "1227_b2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Camerún · Estampida",
+   "titular": "Una estampida antes de un concierto de Tiakola mata a 21 personas",
+   "dato": "21",
+   "dato_txt": "muertos a las puertas de un estadio de Yaundé, casi todos jóvenes",
+   "fuente": "EFE · El Comercio",
+   "mapa": {
+    "centro": [
+     11.5,
+     3.86
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Cameroon"
+    ],
+    "pins": [
+     [
+      11.5,
+      3.86,
+      "YAUNDÉ"
+     ]
+    ]
+   },
+   "fotos": [
+    "1227_c1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Líbano · Ataque",
+   "titular": "Israel mata al jefe militar de Hezbolá cerca de Beirut",
+   "dato": "1.º",
+   "dato_txt": "ataque tan cerca de la capital libanesa desde junio",
+   "fuente": "Al Jazeera · CNN",
+   "mapa": {
+    "centro": [
+     35.5,
+     33.85
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Lebanon"
+    ],
+    "pins": [
+     [
+      35.5,
+      33.85,
+      "BEIRUT"
+     ]
+    ]
+   },
+   "fotos": [
+    "1227_d1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · DGT",
+   "titular": "La DGT sigue caída seis días después de un ciberataque",
+   "dato": "6",
+   "dato_txt": "días sin poder pagar multas ni matricular coches; plazos congelados",
+   "fuente": "Xataka · El Español",
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.42
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.7,
+      40.42,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "1227_e1"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto",
+   "fotos": []
+  }
+ ]
+}
