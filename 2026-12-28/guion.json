@@ -1,0 +1,168 @@
+{
+ "fecha": "Lunes 28 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Lunes",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Cuba · Ataque de EE. UU.",
+   "titular": "EE. UU. bombardea el puerto de La Habana",
+   "dato": "1",
+   "dato_txt": "herido, según Díaz-Canel: «ataque limitado pero injustificado»",
+   "fuente": "AP · Al Jazeera · CBS",
+   "mapa": {
+    "centro": [
+     -82.35,
+     23.13
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Cuba"
+    ],
+    "pins": [
+     [
+      -82.35,
+      23.13,
+      "LA HABANA"
+     ]
+    ]
+   },
+   "fotos": [
+    "1228_a1",
+    "1228_a2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Latinoamérica · Reacciones",
+   "titular": "Sheinbaum rechaza la ofensiva; De la Espriella la aplaude",
+   "dato": "2",
+   "dato_txt": "posturas opuestas en la región ante el ataque a Cuba",
+   "fuente": "Milenio · El Universal",
+   "mapa": {
+    "centro": [
+     -99.13,
+     19.43
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Mexico"
+    ],
+    "pins": [
+     [
+      -99.13,
+      19.43,
+      "CIUDAD DE MÉXICO"
+     ]
+    ]
+   },
+   "fotos": [
+    "1228_b2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Nigeria · Estampida",
+   "titular": "Tercera estampida mortal en Nigeria en plena Navidad",
+   "dato": "12",
+   "dato_txt": "muertos y 26 heridos en el estado de Ebonyi",
+   "fuente": "AP · Dawn",
+   "mapa": {
+    "centro": [
+     8.11,
+     6.32
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Nigeria"
+    ],
+    "pins": [
+     [
+      8.11,
+      6.32,
+      "EBONYI"
+     ]
+    ]
+   },
+   "fotos": [
+    "1228_c1"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Yemen · Bombardeo",
+   "titular": "Un bombardeo contra un mercado mayorista mata al menos a 12 personas",
+   "dato": "40",
+   "dato_txt": "heridos; hutíes y Gobierno se culpan entre sí",
+   "fuente": "AP · US News",
+   "mapa": {
+    "centro": [
+     44.02,
+     13.58
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Yemen"
+    ],
+    "pins": [
+     [
+      44.02,
+      13.58,
+      "YEMEN"
+     ]
+    ]
+   },
+   "fotos": [
+    "1228_d2"
+   ]
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Investidura",
+   "titular": "El rey empieza a recibir a los partidos para la investidura",
+   "dato": "28-29",
+   "dato_txt": "de diciembre, ronda de consultas sin acuerdo cerrado entre PP y Vox",
+   "fuente": "elDiario.es · Infobae",
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.42
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.7,
+      40.42,
+      "MADRID"
+     ]
+    ]
+   },
+   "fotos": [
+    "1213_h1",
+    "1228_e1"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto",
+   "fotos": []
+  }
+ ]
+}

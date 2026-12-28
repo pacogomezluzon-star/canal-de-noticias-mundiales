@@ -752,3 +752,19 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   Créditos sin autor verificado: render2.credit_text ya no deja «Foto:  ·» vacío cuando falta el autor (omite los campos vacíos).
   IG contenedor 18152039776590444 creado a las 19:13Z; send_later 21:45 (trig_01PsxFw14p9GxSPXZkHoAaKT). YouTube sigue suspendido.
   27/12 publicado: Instagram https://www.instagram.com/reel/DhdpvaEhH_y/ (21:29:27Z; el worker se reinició a la hora de publicar y salió 44 min tarde). YouTube no (suspendido). Trozos de Drive en la papelera.
+- 28/12: MATEO (1 toma, 539 créditos, 71,2 s) + scribe. FILTRO: Reel 27/12 (naufragio en Esmeraldas, catástrofe LatAm; publicado 44 min tarde, 21:29Z,
+  por un reinicio del worker) 34.278 visitas, 60 compartidos, 59 guardados, 47,3 s → pasa de sobra (el 3.er mejor desde el 13/11; publicarlo tarde no lo hundió).
+  IG 15.980 seguidores (+1.007).
+  EXCEPCIÓN A LA REGLA «nunca militar de apertura»: hoy EE. UU. bombardeó instalaciones militares del puerto de La Habana (Trump: misiles y drones;
+  Díaz-Canel: «limitado pero injustificado», 1 herido; AP/PBS, Al Jazeera, CBS, CNBC, El Universal, Milenio). Es LA noticia del día para un público
+  ~90 % latinoamericano y no hubo ninguna catástrofe LatAm nueva confirmada. Mirar mañana si una apertura geopolítica tan grande rinde como una tragedia.
+  Luego: reacciones (Sheinbaum rechaza, De la Espriella aplaude, Díaz-Canel convoca protesta; Milenio, Libertad Digital, El Universal); 3.ª estampida
+  navideña en Nigeria, Ebonyi, 12 muertos y 26 heridos (AP vía CTV, Dawn, Gulf News); bombardeo de un mercado mayorista en Yemen, 12 muertos y 40 heridos
+  (AP vía US News, KSAT); el rey empieza la ronda de consultas para la investidura (elDiario.es, Infobae agenda). Hoy hubo 3 de política/militar (Cuba ×2
+  y consultas): no había nada mejor confirmado en España ni en Latinoamérica.
+  Descartados: alud de Puno 73 muertos (cifra del 25/12), choque de Mina NL (era de dic. 2025), Chad 56 soldados (sin confirmar), Gaza 75.000 (sin
+  confirmar), cuásar más lejano (24/11), Esparza Luri y montañero del Veleta (1 fuente).
+  Fotos: Commons con directo.py: puerto de La Habana ×2, Zócalo con bandera, Abakaliki con el cerro Azugwu, Taiz (Mussaffar), plano antiguo de la Zarzuela
+  (Juan Gómez de Mora, DP; el «Fachada principal» bajó como ese dibujo) + 1213_h1 Feijóo. 1228_c2 (molino de arroz con mujeres) descartada.
+  Historia 1: un titular de 5 líneas tapaba el dato y las fuentes → acortado a «EE. UU. bombardea el puerto de La Habana». Titulares de ≤ 45 caracteres.
+  IG contenedor 18152129941590444 creado a las 18:38Z; send_later 21:45 (trig_01F6jm6nfRrhZtY9mQuoftjo). YouTube sigue suspendido.
