@@ -768,3 +768,4 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   (Juan Gómez de Mora, DP; el «Fachada principal» bajó como ese dibujo) + 1213_h1 Feijóo. 1228_c2 (molino de arroz con mujeres) descartada.
   Historia 1: un titular de 5 líneas tapaba el dato y las fuentes → acortado a «EE. UU. bombardea el puerto de La Habana». Titulares de ≤ 45 caracteres.
   IG contenedor 18152129941590444 creado a las 18:38Z; send_later 21:45 (trig_01F6jm6nfRrhZtY9mQuoftjo). YouTube sigue suspendido.
+  28/12 publicado: Instagram https://www.instagram.com/reel/DhgKkhdtbTu/ (21:20:44Z; el worker se reinició otra vez justo a la hora de publicar: 35 min tarde, 2.º día seguido). YouTube no (suspendido). Trozos de Drive en la papelera.
