@@ -783,3 +783,4 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   temporal con esas 5 y luego restaurado): malecón y panorámica de Mazatlán, parroquia de Villanueva + La Quemada, puerto de La Restinga (El Hierro),
   restos de dron en el óblast de Járkov (desminador), río La Paz. España, Ucrania y Bolivia con UNA foto (c2 y e2 fallaron).
   IG contenedor 18152216203590444 creado a las ~19:03Z; send_later 21:45 (trig_01298pPSQrcnnozfEVVn7BQu). YouTube sigue suspendido.
+  29/12 publicado: Instagram https://www.instagram.com/reel/DhiyTrUB69h/ (20:45:57Z, a su hora). YouTube no (suspendido). Trozos de Drive en la papelera.
