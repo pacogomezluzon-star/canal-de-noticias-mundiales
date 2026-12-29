@@ -1,0 +1,168 @@
+{
+ "fecha": "Martes 29 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Martes",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "México · Crimen organizado",
+   "titular": "Lunes negro en Sinaloa: 18 asesinados en un día",
+   "dato": "12",
+   "dato_txt": "de ellos en Mazatlán; cinco víctimas eran mujeres",
+   "fuente": "Infobae · Zócalo · Luz Noticias",
+   "fotos": [
+    "1229_a1",
+    "1229_a2"
+   ],
+   "mapa": {
+    "centro": [
+     -106.41,
+     23.25
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Mexico"
+    ],
+    "pins": [
+     [
+      -106.41,
+      23.25,
+      "MAZATLÁN"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "México · Zacatecas",
+   "titular": "Atacan a balazos a un grupo norteño tras un concierto",
+   "dato": "1",
+   "dato_txt": "músico muerto y otro herido en Villanueva",
+   "fuente": "Infobae · El Heraldo de México",
+   "fotos": [
+    "1229_b1",
+    "1229_b2"
+   ],
+   "mapa_historia": {
+    "centro": [
+     -102.8,
+     22.4
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Mexico"
+    ],
+    "pins": [
+     [
+      -102.8,
+      22.4,
+      "VILLANUEVA"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "España · Migración",
+   "titular": "5.735 muertos rumbo a España en 2026",
+   "dato": "510",
+   "dato_txt": "menores entre las víctimas; casi el doble que en 2025",
+   "fuente": "Caminando Fronteras · Telecinco · Qué!",
+   "fotos": [
+    "1229_c1"
+   ],
+   "mapa": {
+    "centro": [
+     -17.98,
+     27.64
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -17.98,
+      27.64,
+      "EL HIERRO"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Ucrania · Guerra",
+   "titular": "Drones rusos matan a 7 civiles en Járkov y Sumi",
+   "dato": "4",
+   "dato_txt": "murieron mientras viajaban en dos coches",
+   "fuente": "Reuters · Kyiv Independent · UNITED24",
+   "fotos": [
+    "1229_d1"
+   ],
+   "mapa": {
+    "centro": [
+     36.0,
+     50.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Ukraine"
+    ],
+    "pins": [
+     [
+      36.0,
+      50.2,
+      "JÁRKOV"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "Bolivia · El Niño",
+   "titular": "Calor extremo y riadas dejan 22 muertos",
+   "dato": "13",
+   "dato_txt": "muertos por el calor y 9 por las riadas en La Paz",
+   "fuente": "AFP · EFE · Euronews",
+   "fotos": [
+    "1229_e1"
+   ],
+   "mapa": {
+    "centro": [
+     -68.15,
+     -16.5
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Bolivia"
+    ],
+    "pins": [
+     [
+      -68.15,
+      -16.5,
+      "LA PAZ"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto",
+   "fotos": []
+  }
+ ]
+}

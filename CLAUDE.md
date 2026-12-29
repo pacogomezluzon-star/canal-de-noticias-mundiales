@@ -769,3 +769,17 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   Historia 1: un titular de 5 líneas tapaba el dato y las fuentes → acortado a «EE. UU. bombardea el puerto de La Habana». Titulares de ≤ 45 caracteres.
   IG contenedor 18152129941590444 creado a las 18:38Z; send_later 21:45 (trig_01F6jm6nfRrhZtY9mQuoftjo). YouTube sigue suspendido.
   28/12 publicado: Instagram https://www.instagram.com/reel/DhgKkhdtbTu/ (21:20:44Z; el worker se reinició otra vez justo a la hora de publicar: 35 min tarde, 2.º día seguido). YouTube no (suspendido). Trozos de Drive en la papelera.
+- 29/12: MATEO (1 toma, 503 créditos, 69 s) + scribe. FILTRO: Reel 28/12 (ataque de EE. UU. a Cuba, apertura geopolítica; publicado 35 min tarde)
+  8.913 visitas, 6 compartidos, 11 guardados, 41,2 s a ~23 h → pasa justo, pero rinde 4 veces menos que las catástrofes LatAm (27/12: 34.591).
+  CONCLUSIÓN: la excepción geopolítica del 28/12 NO funcionó: vuelve la regla (nada militar/político de apertura). IG 16.121 seguidores (+141).
+  Apertura: «lunes negro» en Sinaloa, 18 asesinatos en un día, 12 en Mazatlán, 5 mujeres (Infobae, Zócalo, Luz Noticias, Plaza de Armas; Línea
+  Directa dice 17) → crimen organizado LatAm. Luego: atacan a balazos a un grupo norteño tras un concierto en Villanueva (Zacatecas), 1 músico muerto
+  (Infobae, Heraldo de México); Caminando Fronteras: 5.735 muertos o desaparecidos rumbo a España en 2026, 510 menores (Telecinco, Qué, El Boletín,
+  Noticias SIN); drones rusos matan a 7 civiles en Járkov y Sumi, 4 en dos coches (Reuters, Kyiv Independent, UNITED24; única militar); Bolivia:
+  El Niño, 13 muertos por calor (AFP vía Emol, Euronews) y 9 por riadas en el norte de La Paz (24horas, eju.tv). Bolivia es de 26-27/12: el día no dio más.
+  Descartados: Camerún/Tiakola (ya contado el 27/12), Yemen 28 muertos (sin confirmar), embajada de España en Cuba (sin 2.ª fuente), tiroteo en
+  templo sij de California (sin confirmar), Gaza niña de 10 (1 fuente), Perú 3.500 muertos en carretera (sin confirmar), Shanghái 10 M turistas (02/12).
+  Fotos: Openverse 429 al lanzar 5 búsquedas en paralelo (lanzarlas DE UNA EN UNA). Commons con directo.py + reintento solo de las fallidas (plan.json
+  temporal con esas 5 y luego restaurado): malecón y panorámica de Mazatlán, parroquia de Villanueva + La Quemada, puerto de La Restinga (El Hierro),
+  restos de dron en el óblast de Járkov (desminador), río La Paz. España, Ucrania y Bolivia con UNA foto (c2 y e2 fallaron).
+  IG contenedor 18152216203590444 creado a las ~19:03Z; send_later 21:45 (trig_01298pPSQrcnnozfEVVn7BQu). YouTube sigue suspendido.
