@@ -798,3 +798,4 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   sede de la DGT (1227_e1): mira SIEMPRE plan.json de los 3 días antes de pedir fotos. Descartadas: «Alkenrath.jpg» (una feria, no pega con una
   tragedia) y «Miami skyline from west 20100630» (no parecía Miami). Leverkusen, Miami y España con UNA foto.
   IG contenedor 18152316355590444 creado a las 18:54Z; send_later 21:45 (trig_01SqLcYTWGoqtf6wJtewszhm). YouTube sigue suspendido.
+  30/12 publicado: Instagram https://www.instagram.com/reel/DhlV_DYhsuG/ (20:45:56Z, a su hora). YouTube no (suspendido). Trozos de Drive en la papelera.
