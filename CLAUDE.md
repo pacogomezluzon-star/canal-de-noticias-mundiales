@@ -784,3 +784,17 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   restos de dron en el óblast de Járkov (desminador), río La Paz. España, Ucrania y Bolivia con UNA foto (c2 y e2 fallaron).
   IG contenedor 18152216203590444 creado a las ~19:03Z; send_later 21:45 (trig_01298pPSQrcnnozfEVVn7BQu). YouTube sigue suspendido.
   29/12 publicado: Instagram https://www.instagram.com/reel/DhiyTrUB69h/ (20:45:57Z, a su hora). YouTube no (suspendido). Trozos de Drive en la papelera.
+- 30/12: MATEO (1 toma, 553 créditos, 72,5 s) + scribe. FILTRO: Reel 29/12 (lunes negro en Sinaloa, crimen organizado LatAm) 25.987 visitas,
+  18.657 de alcance, 23 compartidos, 37 guardados, 45,3 s → pasa. 28/12 (Cuba) 9.094/6; 27/12 34.671/60. IG 16.543 seguidores (+422).
+  Apertura: muere Diógenes, portero del Santos (25), en un accidente de lancha en Búzios junto a su madre y su hijo de 11 meses (Metrópoles,
+  CNN Brasil, Lance!, ESPN; famoso + LatAm). Luego: Sinaloa 31 asesinatos en 42 h, 11 mujeres y 3 niñas, Sheinbaum manda más militares a Mazatlán
+  (Infobae, Revista Espejo, Viva la Noticia); Pablo Lyle sale de prisión en Florida, ICE/caso migratorio abierto (Radio Fórmula, AM, Infobae);
+  Leverkusen-Alkenrath 8 muertos (una niña de 7) en el derrumbe tras una explosión, investigan a un vecino de 56 (t-online, ingenieur.de);
+  España: detenido en Barcelona el presunto autor del ciberataque a la DGT, 21 años, prisión provisional (elDiario.es, El Debate, motor.es).
+  Sin política. Descartados: explosión de pirotecnia en la GAM (era del 23/12 y 1 muerto, no 4), Apodaca (marzo), ELN drones (sin fecha de hoy),
+  Camerún Darak (26/12), alud de Puno 79 (27/12), El Niño en Ecuador (cifras del 26/12), luz 120 € (sin confirmar), papa/Cuba (fechas mezcladas).
+  Fotos: Commons con directo.py (429 a ratos, 3 pasadas): Praia Brava de Búzios, Vila Belmiro, catedral de Culiacán ×2, Miami desde Biscayne,
+  Rathaus de Leverkusen, Jefatura de Tráfico de Pontevedra. OJO: mi primer plan repetía el malecón y la panorámica de Mazatlán (1229_a1/a2) y la
+  sede de la DGT (1227_e1): mira SIEMPRE plan.json de los 3 días antes de pedir fotos. Descartadas: «Alkenrath.jpg» (una feria, no pega con una
+  tragedia) y «Miami skyline from west 20100630» (no parecía Miami). Leverkusen, Miami y España con UNA foto.
+  IG contenedor 18152316355590444 creado a las 18:54Z; send_later 21:45 (trig_01SqLcYTWGoqtf6wJtewszhm). YouTube sigue suspendido.

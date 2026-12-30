@@ -1,0 +1,168 @@
+{
+ "fecha": "Miércoles 30 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Miércoles",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Brasil · Tragedia",
+   "titular": "Muere Diógenes, portero del Santos, en un accidente de lancha",
+   "dato": "25",
+   "dato_txt": "años; murieron también su madre y su hijo de 11 meses",
+   "fuente": "Metrópoles · CNN Brasil · Lance!",
+   "fotos": [
+    "1230_a1",
+    "1230_a2"
+   ],
+   "mapa": {
+    "centro": [
+     -41.88,
+     -22.75
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Brazil"
+    ],
+    "pins": [
+     [
+      -41.88,
+      -22.75,
+      "BÚZIOS"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "México · Violencia",
+   "titular": "Sinaloa: 31 asesinatos en 42 horas",
+   "dato": "11",
+   "dato_txt": "víctimas eran mujeres; tres de ellas, niñas",
+   "fuente": "Infobae · Revista Espejo · Luz Noticias",
+   "fotos": [
+    "1230_b1",
+    "1230_b2"
+   ],
+   "mapa": {
+    "centro": [
+     -106.41,
+     23.25
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Mexico"
+    ],
+    "pins": [
+     [
+      -106.41,
+      23.25,
+      "MAZATLÁN"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "México · EE. UU.",
+   "titular": "Pablo Lyle sale de prisión en Florida",
+   "dato": "4",
+   "dato_txt": "años preso por homicidio involuntario; podría ser deportado",
+   "fuente": "Radio Fórmula · Infobae · AM",
+   "fotos": [
+    "1230_c1"
+   ],
+   "mapa": {
+    "centro": [
+     -80.19,
+     25.77
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United States of America"
+    ],
+    "pins": [
+     [
+      -80.19,
+      25.77,
+      "MIAMI"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Alemania · Tragedia",
+   "titular": "Ocho muertos por el derrumbe de un edificio en Leverkusen",
+   "dato": "8",
+   "dato_txt": "muertos, entre ellos una niña de 7 años",
+   "fuente": "t-online · ingenieur.de · The Local",
+   "fotos": [
+    "1230_d3"
+   ],
+   "mapa": {
+    "centro": [
+     7.02,
+     51.03
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Germany"
+    ],
+    "pins": [
+     [
+      7.02,
+      51.03,
+      "LEVERKUSEN"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Ciberataque",
+   "titular": "Detenido en Barcelona el presunto autor del ciberataque a la DGT",
+   "dato": "21",
+   "dato_txt": "años tiene el joven, ya en prisión provisional",
+   "fuente": "elDiario.es · El Debate · motor.es",
+   "fotos": [
+    "1230_e2"
+   ],
+   "mapa": {
+    "centro": [
+     2.17,
+     41.39
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      2.17,
+      41.39,
+      "BARCELONA"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto",
+   "fotos": []
+  }
+ ]
+}
