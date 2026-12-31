@@ -1,0 +1,167 @@
+{
+ "fecha": "Jueves 31 dic 2026",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Jueves",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Cachemira · Tragedia",
+   "titular": "Un alud de nieve sepulta una aldea en Cachemira",
+   "dato": "+65",
+   "dato_txt": "muertos y decenas de desaparecidos en el valle de Gurez",
+   "fuente": "EFE · CNN · UPI",
+   "fotos": [
+    "1231_a1",
+    "1231_a2"
+   ],
+   "mapa": {
+    "centro": [
+     74.78,
+     34.63
+    ],
+    "zoom": 5200,
+    "paises": [],
+    "pins": [
+     [
+      74.78,
+      34.63,
+      "GUREZ"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Perú · Tragedia",
+   "titular": "Una quebrada arrastra una miniván en Piura",
+   "dato": "5",
+   "dato_txt": "personas siguen desaparecidas; varios pasajeros, rescatados",
+   "fuente": "RPP · Andina · Infobae",
+   "fotos": [
+    "1231_b2"
+   ],
+   "mapa": {
+    "centro": [
+     -79.97,
+     -5.2
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Peru"
+    ],
+    "pins": [
+     [
+      -79.97,
+      -5.2,
+      "PIURA"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Turquía · Tragedia",
+   "titular": "Un autobús cae por un barranco helado en Erzurum",
+   "dato": "23",
+   "dato_txt": "muertos y 25 heridos; viajaba hacia Georgia",
+   "fuente": "NBC · RTÉ · Gulf News",
+   "fotos": [
+    "1231_c1",
+    "1231_c2"
+   ],
+   "mapa": {
+    "centro": [
+     41.55,
+     40.3
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Turkey"
+    ],
+    "pins": [
+     [
+      41.55,
+      40.3,
+      "ERZURUM"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "España · Religión",
+   "titular": "Santiago abre la Puerta Santa: empieza el Año Santo",
+   "dato": "2032",
+   "dato_txt": "será el próximo Año Santo Compostelano",
+   "fuente": "El Debate · Infovaticana · El Español",
+   "fotos": [
+    "1231_d2"
+   ],
+   "mapa": {
+    "centro": [
+     -8.54,
+     42.88
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -8.54,
+      42.88,
+      "SANTIAGO"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "Mundo · Año Nuevo",
+   "titular": "Kiribati y Sídney ya están en 2027",
+   "dato": "12",
+   "dato_txt": "minutos de fuegos artificiales sobre el puerto de Sídney",
+   "fuente": "El Tiempo · Informador · Minuto30",
+   "fotos": [
+    "1231_e1",
+    "1231_e2"
+   ],
+   "mapa": {
+    "centro": [
+     151.21,
+     -33.87
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Australia"
+    ],
+    "pins": [
+     [
+      151.21,
+      -33.87,
+      "SÍDNEY"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto",
+   "fotos": []
+  }
+ ]
+}

@@ -799,3 +799,17 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   tragedia) y «Miami skyline from west 20100630» (no parecía Miami). Leverkusen, Miami y España con UNA foto.
   IG contenedor 18152316355590444 creado a las 18:54Z; send_later 21:45 (trig_01SqLcYTWGoqtf6wJtewszhm). YouTube sigue suspendido.
   30/12 publicado: Instagram https://www.instagram.com/reel/DhlV_DYhsuG/ (20:45:56Z, a su hora). YouTube no (suspendido). Trozos de Drive en la papelera.
+- 31/12 (Nochevieja): MATEO (1 toma, 512 créditos, 68,1 s) + scribe. FILTRO: Reel 30/12 (muerte de Diógenes, portero del Santos; famoso + LatAm)
+  32.525 visitas, 23.382 de alcance, 16 compartidos, 48 guardados, 52,3 s de media → pasa (el mejor tiempo medio hasta ahora). 29/12 26.203/23;
+  28/12 9.148/6. IG 17.509 seguidores (+966).
+  Apertura: alud de nieve sepulta la aldea de Gund Gul Sheikh, valle de Gurez (Bandipora, Cachemira), >65 muertos (41 cuerpos recuperados, 25
+  desaparecidos), aislada una semana por la mayor nevada en décadas (EFE/Infobae, CNN, UPI). Mapa con "paises": [] (territorio en disputa).
+  Luego: Piura (Perú), la quebrada Río Seco arrastra una miniván de la ruta Huancabamba en Buenos Aires (Morropón), 5 rescatados y al menos
+  5 desaparecidos (Andina, RPP, La República, Infobae); Turquía, autobús turístico Diyarbakır→Tiflis cae por un barranco helado en la
+  Erzurum–Tortum, 23 muertos y 25 heridos, dos chicas de 14 y 15 (NBC, RTÉ, Gulf News); Santiago abre la Puerta Santa (Año Santo 2027, el
+  próximo en 2032; El Debate, Infovaticana, El Español); Kiribati y Sídney entran en 2027, 12 min de fuegos (El Tiempo, Informador, Minuto30).
+  Sin política. Cierre con «Feliz año nuevo». Descartados (1 fuente o sin confirmar): El Hierro 155 migrantes, niña gitana en Hungría, tráiler
+  en Chiapas, niño de Nueva York, Kursk 21 muertos (militar), canje de presos (las cifras no cuadraban).
+  Fotos: Commons con directo.py (429 a ratos): Gurez Valley 04 (Journo Mohsin) + Habba Khatoon, río Chira crecido, D950 Erzurum-Artvin +
+  Erzurum, Puerta Santa (Filpo Cabana), Sídney 2025 y 2008. Fallaron el puente Bolognesi (Piura) y la Puerta Santa de Flickr: Perú y España con UNA foto.
+  IG contenedor 18152423866590444 creado a las 18:30Z; send_later 21:45 (trig_01TZTfzaNHR9EprZhpkUEr2q). YouTube sigue suspendido.
