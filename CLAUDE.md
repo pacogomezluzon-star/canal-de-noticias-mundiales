@@ -813,3 +813,4 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   Fotos: Commons con directo.py (429 a ratos): Gurez Valley 04 (Journo Mohsin) + Habba Khatoon, río Chira crecido, D950 Erzurum-Artvin +
   Erzurum, Puerta Santa (Filpo Cabana), Sídney 2025 y 2008. Fallaron el puente Bolognesi (Piura) y la Puerta Santa de Flickr: Perú y España con UNA foto.
   IG contenedor 18152423866590444 creado a las 18:30Z; send_later 21:45 (trig_01TZTfzaNHR9EprZhpkUEr2q). YouTube sigue suspendido.
+  31/12 publicado: Instagram https://www.instagram.com/reel/Dhn4AGFhs5-/ (20:45:44Z, a su hora). YouTube no (suspendido). Trozos de Drive en la papelera.
