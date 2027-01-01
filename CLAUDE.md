@@ -814,3 +814,20 @@ CONCLUSIONES (aplicar cada día, además del FILTRO DE ENGANCHE):
   Erzurum, Puerta Santa (Filpo Cabana), Sídney 2025 y 2008. Fallaron el puente Bolognesi (Piura) y la Puerta Santa de Flickr: Perú y España con UNA foto.
   IG contenedor 18152423866590444 creado a las 18:30Z; send_later 21:45 (trig_01TZTfzaNHR9EprZhpkUEr2q). YouTube sigue suspendido.
   31/12 publicado: Instagram https://www.instagram.com/reel/Dhn4AGFhs5-/ (20:45:44Z, a su hora). YouTube no (suspendido). Trozos de Drive en la papelera.
+- 01/01/2027: MATEO (1 toma, 1.063 créditos — se acabó el descuento del 50 % del conector —, 71 s) + scribe. FILTRO: Reel 31/12 (alud de Gurez)
+  26.845 visitas, 19.574 de alcance, 23 compartidos, 46 guardados, 40,5 s → pasa. 30/12 32.858/16; 29/12 26.259/23. IG 17.917 seguidores (+408).
+  ⚠️ CORRECCIÓN: la cifra del 31/12 («más de 65 muertos») mezclaba muertos y desaparecidos: el 01/01 iban 41 cuerpos recuperados y ~13 atrapados
+  en dos aldeas (Deccan Herald, ANI, Oneindia). Con cifras de rescates en curso, decir «al menos N muertos» (cuerpos) + «N desaparecidos».
+  Apertura: Año Nuevo trágico en LATAM: explosión de pirotecnia en São Bernardo do Campo (Gran São Paulo) mata a un padre (60, PM retirado), su hijo
+  (30) y su yerno (33); una cámara lo grabó (Metrópoles, A Tarde, Diario de Pernambuco, Cruzeiro FM). Luego: coche bomba (NPR con 20-30 lanzadores)
+  contra el Batallón García Rovira de Pamplona (Norte de Santander), atribuido al ELN, mata a una niña de 10 y una mujer de 80 (Infobae, Teleantioquia,
+  Pulzo, Metropolitano); muere Arthur Sales (24), delantero brasileño del Mamelodi Sundowns, tras un golpe en la cabeza entrenando el 19/12 (ESPN, CNN
+  Brasil, Placar, Terra); Reino Unido: desde hoy prohibido de por vida vender tabaco a los nacidos desde el 1/1/2009 (Reuters, gov.uk, Newshub);
+  España: Vera (Majadahonda) y Aitana Alejandra (Clínico de Valencia), primeras bebés de 2027 (Telecinco, Público, El Plural). Sin política.
+  Descartados: Leo Dan (murió el 01/01/2025: un «efemérides» lo coló como de hoy), Louie Pérez de Los Lobos (bulo, sigue vivo), Storm Éric en
+  Francia (sin confirmar), tiroteos de Año Nuevo en EE. UU. (sueltos), Soweto (31/12).
+  Fotos: Commons con directo.py (429 constantes, 3 pasadas): panorámica de São Bernardo, Pamplona (Colombia) panorámica, Loftus Versfeld ×2
+  (estadio de los Sundowns), paquete británico «UK DUTY PAID» (Cig.packet.750pix), recién nacido (Bonnie Gruenberg) + Danderyd. Brasil, Colombia y
+  Reino Unido con UNA foto. 0101_a2 descartada: era Dilma Rousseff con gente (el título no lo decía). Openverse 429 todo el rato. Había un gráfico de
+  reserva (0101_g1) que al final no hizo falta.
+  IG contenedor 18152551792590444 creado a las 18:48Z; send_later 21:45 (trig_01KptY1dPJwXrv4t8APK5UWr). YouTube sigue suspendido.

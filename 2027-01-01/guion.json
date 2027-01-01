@@ -1,0 +1,168 @@
+{
+ "fecha": "Viernes 1 ene 2027",
+ "segmentos": [
+  {
+   "tipo": "intro",
+   "marca": "Viernes",
+   "sub": "Mundo · Latinoamérica · España",
+   "fotos": []
+  },
+  {
+   "tipo": "noticia",
+   "n": 1,
+   "marca": "Uno",
+   "tag": "Brasil · Tragedia",
+   "titular": "Tres de una familia mueren por pirotecnia en Año Nuevo",
+   "dato": "3",
+   "dato_txt": "muertos: un padre, su hijo y su yerno",
+   "fuente": "Metrópoles · A Tarde · Diario de Pernambuco",
+   "fotos": [
+    "0101_a1"
+   ],
+   "mapa": {
+    "centro": [
+     -46.56,
+     -23.69
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Brazil"
+    ],
+    "pins": [
+     [
+      -46.56,
+      -23.69,
+      "SÃO BERNARDO"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 2,
+   "marca": "Dos",
+   "tag": "Colombia · Atentado",
+   "titular": "Coche bomba contra un batallón en Pamplona",
+   "dato": "2",
+   "dato_txt": "civiles muertos: una niña de 10 años y una mujer de 80",
+   "fuente": "Infobae · Teleantioquia · Pulzo",
+   "fotos": [
+    "0101_b1"
+   ],
+   "mapa": {
+    "centro": [
+     -72.65,
+     7.38
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Colombia"
+    ],
+    "pins": [
+     [
+      -72.65,
+      7.38,
+      "PAMPLONA"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 3,
+   "marca": "Tres",
+   "tag": "Fútbol · Luto",
+   "titular": "Muere Arthur Sales, delantero del Mamelodi Sundowns",
+   "dato": "24",
+   "dato_txt": "años; sufrió un golpe en la cabeza entrenando",
+   "fuente": "ESPN · CNN Brasil · Placar",
+   "fotos": [
+    "0101_c1",
+    "0101_c2"
+   ],
+   "mapa": {
+    "centro": [
+     28.22,
+     -25.75
+    ],
+    "zoom": 5200,
+    "paises": [
+     "South Africa"
+    ],
+    "pins": [
+     [
+      28.22,
+      -25.75,
+      "PRETORIA"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 4,
+   "marca": "Cuatro",
+   "tag": "Reino Unido · Salud",
+   "titular": "Prohibido vender tabaco a los nacidos desde 2009",
+   "dato": "2009",
+   "dato_txt": "los nacidos desde ese año no podrán comprarlo nunca",
+   "fuente": "Reuters · Gobierno británico · Newshub",
+   "fotos": [
+    "0101_d3"
+   ],
+   "mapa": {
+    "centro": [
+     -0.13,
+     51.5
+    ],
+    "zoom": 5200,
+    "paises": [
+     "United Kingdom"
+    ],
+    "pins": [
+     [
+      -0.13,
+      51.5,
+      "LONDRES"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "noticia",
+   "n": 5,
+   "marca": "Cinco",
+   "tag": "España · Sociedad",
+   "titular": "Vera y Aitana Alejandra, las primeras bebés de 2027",
+   "dato": "00:00",
+   "dato_txt": "nacieron con las campanadas en Madrid y Valencia",
+   "fuente": "Telecinco · Público · El Plural",
+   "fotos": [
+    "0101_e1",
+    "0101_e2"
+   ],
+   "mapa": {
+    "centro": [
+     -3.7,
+     40.42
+    ],
+    "zoom": 5200,
+    "paises": [
+     "Spain"
+    ],
+    "pins": [
+     [
+      -3.7,
+      40.42,
+      "MADRID"
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "outro",
+   "marca": "Esto",
+   "fotos": []
+  }
+ ]
+}
